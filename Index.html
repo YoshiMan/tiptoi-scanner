@@ -9,7 +9,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet" />
   <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
   <style>
-    /* Material Design 3 Color Tokens (Light & Dark Mode) */
     :root {
       --md-sys-color-primary: #9c4300;
       --md-sys-color-on-primary: #ffffff;
@@ -30,7 +29,6 @@
       --md-sys-color-error-container: #ffdad6;
       --md-sys-color-on-error-container: #410002;
       --md-sys-elevation-1: 0 1px 3px 1px rgba(0,0,0,0.12), 0 1px 2px 0 rgba(0,0,0,0.24);
-      --md-sys-elevation-2: 0 2px 6px 2px rgba(0,0,0,0.12), 0 1px 2px 0 rgba(0,0,0,0.24);
     }
 
     @media (prefers-color-scheme: dark) {
@@ -66,7 +64,6 @@
       padding-bottom: 40px;
     }
 
-    /* Top App Bar (M3 Center-aligned) */
     header {
       position: sticky;
       top: 0;
@@ -83,7 +80,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 500;
     }
 
@@ -105,7 +102,6 @@
       gap: 16px;
     }
 
-    /* M3 Card */
     .card {
       background-color: var(--md-sys-color-surface-container);
       border-radius: 20px;
@@ -113,23 +109,21 @@
       box-shadow: var(--md-sys-elevation-1);
     }
 
-    /* M3 Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       height: 44px;
-      padding: 0 24px;
+      padding: 0 20px;
       border-radius: 999px;
       border: none;
       font-family: inherit;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
-      letter-spacing: 0.01em;
       cursor: pointer;
       text-decoration: none;
-      transition: filter 0.15s ease, transform 0.1s ease;
+      transition: transform 0.1s ease, filter 0.15s ease;
     }
 
     .btn:active { transform: scale(0.98); }
@@ -143,7 +137,6 @@
     }
     .btn-full { width: 100%; }
 
-    /* Scanner Box */
     #reader-wrapper {
       display: none;
       margin-top: 16px;
@@ -154,9 +147,7 @@
     }
     #reader { width: 100%; }
 
-    /* M3 Outlined Text Field */
     .text-field {
-      position: relative;
       display: flex;
       align-items: center;
       background: var(--md-sys-color-surface);
@@ -164,7 +155,6 @@
       border-radius: 14px;
       padding: 4px 14px;
       height: 52px;
-      transition: border-color 0.2s;
     }
     .text-field:focus-within {
       border-color: var(--md-sys-color-primary);
@@ -188,7 +178,6 @@
       align-items: center;
     }
 
-    /* Result Cards */
     .results-header {
       font-size: 0.85rem;
       font-weight: 500;
@@ -206,16 +195,13 @@
       border: 1px solid var(--md-sys-color-outline-variant);
     }
 
-    .book-title {
-      font-size: 1.05rem;
-      font-weight: 500;
-    }
+    .book-title { font-size: 1.05rem; font-weight: 500; }
 
     .book-meta {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--md-sys-color-on-surface-variant);
     }
 
@@ -226,18 +212,22 @@
       border-radius: 8px;
     }
 
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
     .status-banner {
       padding: 12px 16px;
       border-radius: 12px;
       background: var(--md-sys-color-error-container);
       color: var(--md-sys-color-on-error-container);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       display: none;
     }
 
-    .material-symbols-rounded {
-      font-size: 20px;
-    }
+    .material-symbols-rounded { font-size: 20px; }
   </style>
 </head>
 <body>
@@ -251,7 +241,6 @@
   </header>
 
   <main>
-    <!-- Scanner Card -->
     <section class="card">
       <button id="scan-toggle-btn" class="btn btn-filled btn-full" onclick="toggleScanner()">
         <span class="material-symbols-rounded">qr_code_scanner</span>
@@ -263,11 +252,10 @@
       </div>
     </section>
 
-    <!-- Search Card -->
     <section class="card">
       <div class="text-field">
         <span class="material-symbols-rounded" style="color: var(--md-sys-color-on-surface-variant);">search</span>
-        <input type="text" id="search-input" placeholder="ISBN, EAN, Art.-Nr. oder Buchtitel..." oninput="handleSearch()" />
+        <input type="text" id="search-input" placeholder="ISBN, EAN, ID oder Titel..." oninput="handleSearch()" />
         <button class="icon-btn" id="clear-btn" onclick="clearSearch()" style="display:none;" title="Löschen">
           <span class="material-symbols-rounded">close</span>
         </button>
@@ -281,35 +269,36 @@
 
   <script>
     let booksDB = [];
+    let isbnMap = {};
+    let lastScannedCode = "";
     let html5QrCode = null;
     let isScanning = false;
 
-    // 1. Datenbank laden
     async function loadDatabase() {
       try {
-        const response = await fetch('./data/books.json?v=' + Date.now());
-        if (!response.ok) throw new Error('Datenbank noch nicht generiert.');
-        const data = await response.json();
+        const res = await fetch('./data/books.json?v=' + Date.now());
+        if (!res.ok) throw new Error('books.json fehlt');
+        const data = await res.json();
         booksDB = data.items || [];
-        document.getElementById('db-count').textContent = `${booksDB.length} Titel`;
-        document.getElementById('results-info').textContent = 'Scanne einen Barcode oder gib einen Suchbegriff ein.';
-      } catch (err) {
+        isbnMap = data.isbn_map || {};
+        document.getElementById('db-count').textContent = `${booksDB.length} .gme`;
+        document.getElementById('results-info').textContent = 'Scanne eine ISBN/EAN oder suche nach Titel bzw. ID.';
+      } catch (e) {
         document.getElementById('db-count').textContent = 'Offline';
-        showError('Hinweis: data/books.json wurde noch nicht gefunden. Bitte starte einmal die GitHub Action „Update tiptoi Database“.');
+        showError('books.json konnte noch nicht geladen werden. Bitte die GitHub Action einmal ausführen.');
       }
     }
 
     function showError(msg) {
-      const banner = document.getElementById('error-banner');
-      banner.textContent = msg;
-      banner.style.display = 'block';
+      const el = document.getElementById('error-banner');
+      el.textContent = msg;
+      el.style.display = 'block';
     }
 
     function hideError() {
       document.getElementById('error-banner').style.display = 'none';
     }
 
-    // 2. Barcode Scanner (EAN-13 / ISBN)
     async function toggleScanner() {
       const wrapper = document.getElementById('reader-wrapper');
       const btnText = document.getElementById('scan-btn-text');
@@ -339,17 +328,18 @@
         await html5QrCode.start(
           { facingMode: "environment" },
           config,
-          (decodedText) => {
-            // Haptisches Feedback auf Android
+          async (decodedText) => {
             if (navigator.vibrate) navigator.vibrate(100);
-            document.getElementById('search-input').value = decodedText;
-            handleSearch();
-            stopScanner();
+            const cleanCode = decodedText.replace(/[^0-9X]/gi, '').toUpperCase();
+            lastScannedCode = cleanCode;
+            document.getElementById('search-input').value = cleanCode;
+            await stopScanner();
+            await handleScannedCode(cleanCode);
           },
           () => {}
         );
       } catch (err) {
-        showError('Kamerazugriff nicht möglich. Bitte erlaube den Kamerazugriff im Browser (HTTPS erforderlich).');
+        showError('Kamera konnte nicht gestartet werden. Bitte Kameraberechtigung auf HTTPS prüfen.');
         await stopScanner();
       }
     }
@@ -366,7 +356,59 @@
       document.getElementById('scan-btn-text').textContent = 'ISBN / EAN Barcode scannen';
     }
 
-    // 3. Suche (exakt nach ISBN/EAN oder Volltext)
+    async function handleScannedCode(code) {
+      const directMatches = booksDB.filter(item =>
+        (item.isbns && item.isbns.includes(code)) ||
+        (item.article && item.article === code) ||
+        (item.id && item.id === code)
+      );
+
+      if (directMatches.length > 0) {
+        document.getElementById('results-info').textContent = `Direkter Treffer für Code ${code}`;
+        renderResults(directMatches, code);
+        return;
+      }
+
+      // Fallback über OpenLibrary, um den Buchtitel zur ISBN herauszufinden
+      document.getElementById('results-info').textContent = `Code ${code} nicht direkt in isbn_map.json – suche Titel via OpenLibrary...`;
+      let bookTitle = "";
+      try {
+        const res = await fetch(`https://openlibrary.org/api/books?bibkeys=ISBN:${encodeURIComponent(code)}&format=json&jscmd=data`);
+        if (res.ok) {
+          const json = await res.json();
+          const entry = json[`ISBN:${code}`];
+          if (entry && entry.title) bookTitle = entry.title;
+        }
+      } catch (e) {}
+
+      if (bookTitle) {
+        const words = bookTitle
+          .toLowerCase()
+          .replace(/[^a-zäöüß0-9\s]/gi, ' ')
+          .split(/\s+/)
+          .filter(w => w.length >= 3 && !['der', 'die', 'das', 'und', 'mit', 'tiptoi'].includes(w));
+
+        const scored = booksDB
+          .map(item => {
+            const hay = `${item.title} ${item.file_name}`.toLowerCase();
+            const hits = words.filter(w => hay.includes(w)).length;
+            return { item, hits };
+          })
+          .filter(x => x.hits > 0)
+          .sort((a, b) => b.hits - a.hits)
+          .slice(0, 10)
+          .map(x => x.item);
+
+        document.getElementById('results-info').textContent =
+          `OpenLibrary-Titel: „${bookTitle}“ (${code}) – passende .gme-Vorschläge:`;
+        renderResults(scored, code, bookTitle);
+      } else {
+        document.getElementById('results-info').textContent =
+          `Code ${code} gescannt – bitte Titel oder Stichwort ins Suchfeld eingeben.`;
+        handleSearch();
+      }
+    }
+
     function handleSearch() {
       const input = document.getElementById('search-input');
       const query = input.value.trim();
@@ -374,26 +416,34 @@
       hideError();
 
       if (!query) {
+        lastScannedCode = "";
         document.getElementById('results-list').innerHTML = '';
-        document.getElementById('results-info').textContent = 'Scanne einen Barcode oder gib einen Suchbegriff ein.';
+        document.getElementById('results-info').textContent = 'Scanne eine ISBN/EAN oder suche nach Titel bzw. ID.';
         return;
       }
 
-      const cleanDigits = query.replace(/[^0-9X]/gi, '');
+      const cleanCode = query.replace(/[^0-9X]/gi, '').toUpperCase();
       const qLower = query.toLowerCase();
 
       const matches = booksDB.filter(item => {
-        if (cleanDigits.length >= 5) {
-          if ((item.ean && item.ean.includes(cleanDigits)) ||
-              (item.isbn && item.isbn.includes(cleanDigits)) ||
-              (item.article && item.article.includes(cleanDigits))) {
-            return true;
-          }
+        if (cleanCode.length >= 2 && (
+          (item.id && item.id === cleanCode) ||
+          (item.article && item.article === cleanCode) ||
+          (item.isbns && item.isbns.some(c => c.includes(cleanCode)))
+        )) {
+          return true;
         }
-        return (item.title && item.title.toLowerCase().includes(qLower));
+        const inTitles = (item.book_titles || []).some(t => t.toLowerCase().includes(qLower));
+        return (
+          (item.title && item.title.toLowerCase().includes(qLower)) ||
+          (item.file_name && item.file_name.toLowerCase().includes(qLower)) ||
+          inTitles
+        );
       });
 
-      renderResults(matches.slice(0, 30), matches.length, query);
+      document.getElementById('results-info').textContent =
+        matches.length > 0 ? `${matches.length} Treffer gefunden` : `Keine Treffer für „${query}“.`;
+      renderResults(matches.slice(0, 30), cleanCode.length >= 8 ? cleanCode : lastScannedCode, query);
     }
 
     function clearSearch() {
@@ -401,37 +451,51 @@
       handleSearch();
     }
 
-    function renderResults(items, totalCount, query) {
-      const list = document.getElementById('results-list');
-      const info = document.getElementById('results-info');
-      list.innerHTML = '';
-
-      if (items.length === 0) {
-        info.textContent = `Keine Treffer für „${query}“.`;
-        return;
+    function copyMappingSnippet(code, itemId, fileName, bookTitle) {
+      const snippet = `"${code}": {\n  "title": "${bookTitle || fileName}",\n  "file_name": "${fileName}",\n  "id": "${itemId}"\n}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(snippet).then(() => {
+          alert('JSON-Zuordnung für data/isbn_map.json in die Zwischenablage kopiert!');
+        }).catch(() => {
+          prompt('Kopiere diesen Eintrag in data/isbn_map.json:', snippet);
+        });
+      } else {
+        prompt('Kopiere diesen Eintrag in data/isbn_map.json:', snippet);
       }
+    }
 
-      info.textContent = totalCount > 30
-        ? `Zeige Top 30 von ${totalCount} Treffern`
-        : `${totalCount} ${totalCount === 1 ? 'Treffer' : 'Treffer'} gefunden`;
+    function renderResults(items, activeIsbn = "", suggestedTitle = "") {
+      const list = document.getElementById('results-list');
+      list.innerHTML = '';
 
       items.forEach(book => {
         const card = document.createElement('div');
         card.className = 'book-card';
-
         const filename = book.url.split('/').pop();
+        const extraTitles = (book.book_titles || []).join(', ');
+        const mappedCodes = (book.isbns || []).join(', ');
+
         card.innerHTML = `
           <div class="book-title">${escapeHtml(book.title)}</div>
+          ${extraTitles ? `<div style="font-size:0.85rem; color:var(--md-sys-color-on-surface-variant);">Buchtitel: ${escapeHtml(extraTitles)}</div>` : ''}
           <div class="book-meta">
-            ${book.isbn ? `<span class="chip">ISBN: ${escapeHtml(book.isbn)}</span>` : ''}
-            ${book.ean ? `<span class="chip">EAN: ${escapeHtml(book.ean)}</span>` : ''}
-            ${book.article ? `<span class="chip">Art.-Nr.: ${escapeHtml(book.article)}</span>` : ''}
+            ${book.id ? `<span class="chip">ID: ${escapeHtml(book.id)}</span>` : ''}
+            ${book.version ? `<span class="chip">Stand: ${escapeHtml(book.version)}</span>` : ''}
+            ${mappedCodes ? `<span class="chip">ISBN/EAN: ${escapeHtml(mappedCodes)}</span>` : ''}
             <span class="chip">${escapeHtml(filename)}</span>
           </div>
-          <a href="${escapeHtml(book.url)}" class="btn btn-filled" download="${escapeHtml(filename)}" target="_blank" rel="noopener">
-            <span class="material-symbols-rounded">download</span>
-            <span>.gme Audiodatei herunterladen</span>
-          </a>
+          <div class="card-actions">
+            <a href="${escapeHtml(book.url)}" class="btn btn-filled" download="${escapeHtml(filename)}" target="_blank" rel="noopener">
+              <span class="material-symbols-rounded">download</span>
+              <span>.gme laden</span>
+            </a>
+            ${activeIsbn ? `
+              <button class="btn btn-tonal" onclick='copyMappingSnippet(${JSON.stringify(activeIsbn)}, ${JSON.stringify(book.id || "")}, ${JSON.stringify(book.file_name || "")}, ${JSON.stringify(suggestedTitle || book.title)})'>
+                <span class="material-symbols-rounded">content_copy</span>
+                <span>ISBN ${escapeHtml(activeIsbn)} zuordnen</span>
+              </button>
+            ` : ''}
+          </div>
         `;
         list.appendChild(card);
       });
