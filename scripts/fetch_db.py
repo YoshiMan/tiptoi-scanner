@@ -3,6 +3,7 @@ import io
 import json
 import os
 import re
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -14,7 +15,7 @@ URLS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; tiptoi-audio-finder/1.0)"
+    "User-Agent": "Mozilla/5.0 (compatible; tiptoi-audio-finder/1.1)"
 }
 
 
@@ -40,20 +41,78 @@ def normalize_digits(val):
     return re.sub(r"[^0-9X]", "", str(val).upper())
 
 
+def title_from_url(url):
+    path = urllib.parse.urlparse(url).path
+    filename = path.split("/")[-1]
+    stem = re.sub(r"\.gme$", "", filename, flags=re.IGNORECASE)
+    stem = urllib.parse.unquote(stem)
+    # Typische Präfixe wie CREATE_ oder Produkt-IDs am Anfang aufräumen
+    cleaned = re.sub(r"^[A-Z0-9]+[-_]", "", stem) if "_" in stem or "-" in stem else stem
+    cleaned = cleaned.replace("_", " ").replace("-", " ")
+    # CamelCase trennen (z. B. WissenQuizzenFCBayernMuenchen -> Wissen Quizzen FC Bayern Muenchen)
+    cleaned = re.sub(r"([a-z])([A-Z])", r"\1 \2", cleaned)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    return cleaned or filename
+
+
+def extract_13_digit_code(values):
+    for v in values:
+        if not v:
+            continue
+        match = re.search(r"\b(978\d{10}|400\d{10}|\d{13})\b", str(v))
+        if match:
+            return match.group(1)
+    return ""
+
+
 def parse_csv(text):
     items = []
-    # Trennzeichen automatisch erkennen (; oder ,)
-    dialect = csv.Sniffer().sniff(text[:4096], delimiters=";,")
-    reader = csv.DictReader(io.StringIO(text), dialect=dialect)
+    lines = [line for line in text.splitlines() if line.strip()]
+    print("Erste 5 Rohzeilen der Quelle:")
+    for line in lines[:5]:
+        print("  ", line[:240])
 
-    for row in reader:
-        # Spaltennamen flexibel matchen
-        lower_map = {k.strip().lower(): (v.strip() if v else "") for k, v in row.items() if k}
+    sample = "\n".join(lines[:20])
+    try:
+        dialect = csv.Sniffer().sniff(sample, delimiters=";,|\t")
+        delim = dialect.delimiter
+    except csv.Error:
+        delim = ";" if ";" in lines[0] else ","
+
+    reader = csv.reader(io.StringIO("\n".join(lines)), delimiter=delim)
+    rows = list(reader)
+    if not rows:
+        return items
+
+    # Prüfen, ob erste Zeile wie ein Header aussieht
+    first_row = rows[0]
+    has_header = any(
+        any(k in cell.lower() for k in ("title", "titel", "name", "isbn", "ean", "gme", "url", "art", "id"))
+        for cell in first_row
+    )
+
+    if has_header:
+        headers = [h.strip().lower() for h in first_row]
+        print("Erkannte Spalten:", headers)
+        data_rows = rows[1:]
+    else:
+        print("Kein Header erkannt – nutze Spaltenindexierung.")
+        headers = [f"col_{i}" for i in range(len(first_row))]
+        data_rows = rows
+
+    for row in data_rows:
+        if not row:
+            continue
+        row_map = {
+            headers[i]: row[i].strip()
+            for i in range(min(len(headers), len(row)))
+            if row[i] and row[i].strip()
+        }
 
         gme_url = ""
-        for k, v in lower_map.items():
-            if ".gme" in v.lower():
-                gme_url = v
+        for val in row_map.values():
+            if ".gme" in val.lower():
+                gme_url = val
                 break
 
         if not gme_url:
@@ -64,27 +123,28 @@ def parse_csv(text):
         elif not gme_url.startswith("http"):
             gme_url = "https://cdn.ravensburger.de/db/" + gme_url.lstrip("/")
 
-        title = (
-            lower_map.get("titel")
-            or lower_map.get("title")
-            or lower_map.get("name")
-            or lower_map.get("produktname")
-            or "Unbekannter Titel"
-        )
-        isbn = normalize_digits(lower_map.get("isbn", ""))
-        ean = normalize_digits(lower_map.get("ean", ""))
-        article = normalize_digits(
-            lower_map.get("artikelnr")
-            or lower_map.get("artikelnummer")
-            or lower_map.get("article")
-            or lower_map.get("id")
-            or ""
-        )
+        title = ""
+        for key in ("titel", "title", "produktname", "productname", "name", "bezeichnung"):
+            if key in row_map:
+                title = row_map[key]
+                break
+        if not title:
+            title = title_from_url(gme_url)
 
-        # Bei deutschen tiptoi-Büchern ist ISBN-13 oft identisch mit der EAN (978-3-473-...)
-        if not isbn and ean.startswith("978"):
+        isbn = normalize_digits(row_map.get("isbn", ""))
+        ean = normalize_digits(row_map.get("ean", "") or row_map.get("gtin", ""))
+        article = ""
+        for key in ("artikelnr", "artikelnummer", "article", "articlenumber", "sku", "id"):
+            if key in row_map and row_map[key] != gme_url:
+                article = normalize_digits(row_map[key])
+                break
+
+        found_13 = extract_13_digit_code(row_map.values())
+        if not ean and found_13:
+            ean = found_13
+        if not isbn and (ean.startswith("978") or ean.startswith("979")):
             isbn = ean
-        if not ean and isbn.startswith("978"):
+        if not ean and (isbn.startswith("978") or isbn.startswith("979")):
             ean = isbn
 
         items.append({
@@ -114,11 +174,19 @@ def parse_xml(text):
             gme_url = "https://cdn.ravensburger.de" + gme_url
 
         data = {c.tag.lower(): (c.text.strip() if c.text else "") for c in elem}
-        title = data.get("title") or data.get("titel") or data.get("name") or "Unbekannter Titel"
+        title = (
+            data.get("title")
+            or data.get("titel")
+            or data.get("name")
+            or title_from_url(gme_url)
+        )
         isbn = normalize_digits(data.get("isbn", ""))
-        ean = normalize_digits(data.get("ean", ""))
+        ean = normalize_digits(data.get("ean", "") or data.get("gtin", ""))
         article = normalize_digits(data.get("article") or data.get("id") or "")
 
+        found_13 = extract_13_digit_code(data.values())
+        if not ean and found_13:
+            ean = found_13
         if not isbn and ean.startswith("978"):
             isbn = ean
         if not ean and isbn.startswith("978"):
@@ -143,7 +211,6 @@ def main():
     else:
         items = parse_csv(content)
 
-    # Duplikate anhand von URL + EAN bereinigen
     seen = set()
     unique_items = []
     for item in items:
@@ -169,3 +236,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
