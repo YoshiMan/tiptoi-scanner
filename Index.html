@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tiptoi® Audio-Finder & Scanner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet" />
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+  <style>
+    /* Material Design 3 Color Tokens (Light & Dark Mode) */
+    :root {
+      --md-sys-color-primary: #9c4300;
+      --md-sys-color-on-primary: #ffffff;
+      --md-sys-color-primary-container: #ffdbca;
+      --md-sys-color-on-primary-container: #331100;
+      --md-sys-color-secondary: #765848;
+      --md-sys-color-on-secondary: #ffffff;
+      --md-sys-color-secondary-container: #ffdbca;
+      --md-sys-color-on-secondary-container: #2b160a;
+      --md-sys-color-surface: #fff8f5;
+      --md-sys-color-surface-container: #f7ebe5;
+      --md-sys-color-surface-container-high: #f1e5df;
+      --md-sys-color-on-surface: #221a15;
+      --md-sys-color-on-surface-variant: #52443c;
+      --md-sys-color-outline: #85746b;
+      --md-sys-color-outline-variant: #d7c3b8;
+      --md-sys-color-error: #ba1a1a;
+      --md-sys-color-error-container: #ffdad6;
+      --md-sys-color-on-error-container: #410002;
+      --md-sys-elevation-1: 0 1px 3px 1px rgba(0,0,0,0.12), 0 1px 2px 0 rgba(0,0,0,0.24);
+      --md-sys-elevation-2: 0 2px 6px 2px rgba(0,0,0,0.12), 0 1px 2px 0 rgba(0,0,0,0.24);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --md-sys-color-primary: #ffb68f;
+        --md-sys-color-on-primary: #542100;
+        --md-sys-color-primary-container: #773200;
+        --md-sys-color-on-primary-container: #ffdbca;
+        --md-sys-color-secondary: #e6beaa;
+        --md-sys-color-on-secondary: #432b1d;
+        --md-sys-color-secondary-container: #5c4032;
+        --md-sys-color-on-secondary-container: #ffdbca;
+        --md-sys-color-surface: #19120e;
+        --md-sys-color-surface-container: #261e19;
+        --md-sys-color-surface-container-high: #312823;
+        --md-sys-color-on-surface: #efe0d8;
+        --md-sys-color-on-surface-variant: #d7c3b8;
+        --md-sys-color-outline: #9f8d84;
+        --md-sys-color-outline-variant: #52443c;
+        --md-sys-color-error: #ffb4ab;
+        --md-sys-color-error-container: #93000a;
+        --md-sys-color-on-error-container: #ffdad6;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--md-sys-color-surface);
+      color: var(--md-sys-color-on-surface);
+      line-height: 1.5;
+      padding-bottom: 40px;
+    }
+
+    /* Top App Bar (M3 Center-aligned) */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: var(--md-sys-color-surface-container);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--md-sys-color-outline-variant);
+    }
+
+    .app-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      font-weight: 500;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+      font-weight: 500;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* M3 Card */
+    .card {
+      background-color: var(--md-sys-color-surface-container);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--md-sys-elevation-1);
+    }
+
+    /* M3 Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 44px;
+      padding: 0 24px;
+      border-radius: 999px;
+      border: none;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      text-decoration: none;
+      transition: filter 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn-filled {
+      background-color: var(--md-sys-color-primary);
+      color: var(--md-sys-color-on-primary);
+    }
+    .btn-tonal {
+      background-color: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+    }
+    .btn-full { width: 100%; }
+
+    /* Scanner Box */
+    #reader-wrapper {
+      display: none;
+      margin-top: 16px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #000;
+      border: 2px solid var(--md-sys-color-primary);
+    }
+    #reader { width: 100%; }
+
+    /* M3 Outlined Text Field */
+    .text-field {
+      position: relative;
+      display: flex;
+      align-items: center;
+      background: var(--md-sys-color-surface);
+      border: 1.5px solid var(--md-sys-color-outline);
+      border-radius: 14px;
+      padding: 4px 14px;
+      height: 52px;
+      transition: border-color 0.2s;
+    }
+    .text-field:focus-within {
+      border-color: var(--md-sys-color-primary);
+      border-width: 2px;
+    }
+    .text-field input {
+      border: none;
+      outline: none;
+      background: transparent;
+      color: var(--md-sys-color-on-surface);
+      font-size: 1rem;
+      width: 100%;
+      padding: 0 8px;
+    }
+    .icon-btn {
+      background: none;
+      border: none;
+      color: var(--md-sys-color-on-surface-variant);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Result Cards */
+    .results-header {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--md-sys-color-on-surface-variant);
+      padding: 0 4px;
+    }
+
+    .book-card {
+      background-color: var(--md-sys-color-surface-container-high);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      border: 1px solid var(--md-sys-color-outline-variant);
+    }
+
+    .book-title {
+      font-size: 1.05rem;
+      font-weight: 500;
+    }
+
+    .book-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--md-sys-color-on-surface-variant);
+    }
+
+    .chip {
+      background: var(--md-sys-color-surface);
+      border: 1px solid var(--md-sys-color-outline-variant);
+      padding: 2px 10px;
+      border-radius: 8px;
+    }
+
+    .status-banner {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--md-sys-color-error-container);
+      color: var(--md-sys-color-on-error-container);
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .material-symbols-rounded {
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="app-title">
+      <span class="material-symbols-rounded" style="color: var(--md-sys-color-primary); font-size: 28px;">auto_stories</span>
+      <span>tiptoi® Audio-Finder</span>
+    </div>
+    <span class="badge" id="db-count">Lade DB...</span>
+  </header>
+
+  <main>
+    <!-- Scanner Card -->
+    <section class="card">
+      <button id="scan-toggle-btn" class="btn btn-filled btn-full" onclick="toggleScanner()">
+        <span class="material-symbols-rounded">qr_code_scanner</span>
+        <span id="scan-btn-text">ISBN / EAN Barcode scannen</span>
+      </button>
+
+      <div id="reader-wrapper">
+        <div id="reader"></div>
+      </div>
+    </section>
+
+    <!-- Search Card -->
+    <section class="card">
+      <div class="text-field">
+        <span class="material-symbols-rounded" style="color: var(--md-sys-color-on-surface-variant);">search</span>
+        <input type="text" id="search-input" placeholder="ISBN, EAN, Art.-Nr. oder Buchtitel..." oninput="handleSearch()" />
+        <button class="icon-btn" id="clear-btn" onclick="clearSearch()" style="display:none;" title="Löschen">
+          <span class="material-symbols-rounded">close</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="error-banner" class="status-banner"></div>
+    <div class="results-header" id="results-info"></div>
+    <div id="results-list" style="display: flex; flex-direction: column; gap: 12px;"></div>
+  </main>
+
+  <script>
+    let booksDB = [];
+    let html5QrCode = null;
+    let isScanning = false;
+
+    // 1. Datenbank laden
+    async function loadDatabase() {
+      try {
+        const response = await fetch('./data/books.json?v=' + Date.now());
+        if (!response.ok) throw new Error('Datenbank noch nicht generiert.');
+        const data = await response.json();
+        booksDB = data.items || [];
+        document.getElementById('db-count').textContent = `${booksDB.length} Titel`;
+        document.getElementById('results-info').textContent = 'Scanne einen Barcode oder gib einen Suchbegriff ein.';
+      } catch (err) {
+        document.getElementById('db-count').textContent = 'Offline';
+        showError('Hinweis: data/books.json wurde noch nicht gefunden. Bitte starte einmal die GitHub Action „Update tiptoi Database“.');
+      }
+    }
+
+    function showError(msg) {
+      const banner = document.getElementById('error-banner');
+      banner.textContent = msg;
+      banner.style.display = 'block';
+    }
+
+    function hideError() {
+      document.getElementById('error-banner').style.display = 'none';
+    }
+
+    // 2. Barcode Scanner (EAN-13 / ISBN)
+    async function toggleScanner() {
+      const wrapper = document.getElementById('reader-wrapper');
+      const btnText = document.getElementById('scan-btn-text');
+
+      if (isScanning) {
+        await stopScanner();
+        return;
+      }
+
+      hideError();
+      wrapper.style.display = 'block';
+      btnText.textContent = 'Kamera stoppen';
+      isScanning = true;
+
+      html5QrCode = new Html5Qrcode("reader");
+      const config = {
+        fps: 10,
+        qrbox: { width: 260, height: 120 },
+        formatsToSupport: [
+          Html5QrcodeSupportedFormats.EAN_13,
+          Html5QrcodeSupportedFormats.EAN_8,
+          Html5QrcodeSupportedFormats.CODE_128
+        ]
+      };
+
+      try {
+        await html5QrCode.start(
+          { facingMode: "environment" },
+          config,
+          (decodedText) => {
+            // Haptisches Feedback auf Android
+            if (navigator.vibrate) navigator.vibrate(100);
+            document.getElementById('search-input').value = decodedText;
+            handleSearch();
+            stopScanner();
+          },
+          () => {}
+        );
+      } catch (err) {
+        showError('Kamerazugriff nicht möglich. Bitte erlaube den Kamerazugriff im Browser (HTTPS erforderlich).');
+        await stopScanner();
+      }
+    }
+
+    async function stopScanner() {
+      if (html5QrCode && isScanning) {
+        try {
+          await html5QrCode.stop();
+          html5QrCode.clear();
+        } catch (e) {}
+      }
+      isScanning = false;
+      document.getElementById('reader-wrapper').style.display = 'none';
+      document.getElementById('scan-btn-text').textContent = 'ISBN / EAN Barcode scannen';
+    }
+
+    // 3. Suche (exakt nach ISBN/EAN oder Volltext)
+    function handleSearch() {
+      const input = document.getElementById('search-input');
+      const query = input.value.trim();
+      document.getElementById('clear-btn').style.display = query ? 'flex' : 'none';
+      hideError();
+
+      if (!query) {
+        document.getElementById('results-list').innerHTML = '';
+        document.getElementById('results-info').textContent = 'Scanne einen Barcode oder gib einen Suchbegriff ein.';
+        return;
+      }
+
+      const cleanDigits = query.replace(/[^0-9X]/gi, '');
+      const qLower = query.toLowerCase();
+
+      const matches = booksDB.filter(item => {
+        if (cleanDigits.length >= 5) {
+          if ((item.ean && item.ean.includes(cleanDigits)) ||
+              (item.isbn && item.isbn.includes(cleanDigits)) ||
+              (item.article && item.article.includes(cleanDigits))) {
+            return true;
+          }
+        }
+        return (item.title && item.title.toLowerCase().includes(qLower));
+      });
+
+      renderResults(matches.slice(0, 30), matches.length, query);
+    }
+
+    function clearSearch() {
+      document.getElementById('search-input').value = '';
+      handleSearch();
+    }
+
+    function renderResults(items, totalCount, query) {
+      const list = document.getElementById('results-list');
+      const info = document.getElementById('results-info');
+      list.innerHTML = '';
+
+      if (items.length === 0) {
+        info.textContent = `Keine Treffer für „${query}“.`;
+        return;
+      }
+
+      info.textContent = totalCount > 30
+        ? `Zeige Top 30 von ${totalCount} Treffern`
+        : `${totalCount} ${totalCount === 1 ? 'Treffer' : 'Treffer'} gefunden`;
+
+      items.forEach(book => {
+        const card = document.createElement('div');
+        card.className = 'book-card';
+
+        const filename = book.url.split('/').pop();
+        card.innerHTML = `
+          <div class="book-title">${escapeHtml(book.title)}</div>
+          <div class="book-meta">
+            ${book.isbn ? `<span class="chip">ISBN: ${escapeHtml(book.isbn)}</span>` : ''}
+            ${book.ean ? `<span class="chip">EAN: ${escapeHtml(book.ean)}</span>` : ''}
+            ${book.article ? `<span class="chip">Art.-Nr.: ${escapeHtml(book.article)}</span>` : ''}
+            <span class="chip">${escapeHtml(filename)}</span>
+          </div>
+          <a href="${escapeHtml(book.url)}" class="btn btn-filled" download="${escapeHtml(filename)}" target="_blank" rel="noopener">
+            <span class="material-symbols-rounded">download</span>
+            <span>.gme Audiodatei herunterladen</span>
+          </a>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str).replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    loadDatabase();
+  </script>
+</body>
+</html>
