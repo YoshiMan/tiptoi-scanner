@@ -1,2253 +1,3216 @@
 {
-  "updated_at": "2026-11-29T22:15:40.428953+00:00",
+  "updated_at": "2026-11-29T22:19:46.098392+00:00",
   "count": 321,
   "items": [
     {
-      "title": "Abenteuer Grosswerden Liv geht aufs Toepfchen",
+      "id": "301",
+      "version": "20250319",
+      "title": "3 erste Puzzles Bauernhoftiere",
+      "file_name": "3_erste_Puzzles_Bauernhoftiere",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Grosswerden_Liv_geht_aufs_Toepfchen.gme"
-    },
-    {
-      "title": "Abenteuer Grosswerden Piet kommt in den Kindergarten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Grosswerden_Piet_kommt_in_den_Kindergarten.gme"
-    },
-    {
-      "title": "Abenteuer Grosswerden Smilla lernt ein gutes Miteinander",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Grosswerden_Smilla_lernt_ein_gutes_Miteinander.gme"
-    },
-    {
-      "title": "Abenteuer Supermarkt",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Supermarkt.gme"
-    },
-    {
-      "title": "Abenteuer Tierwelt",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer%20Tierwelt.gme"
-    },
-    {
-      "title": "Advenstkalender Wichtelwald",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Advenstkalender%20Wichtelwald.gme"
-    },
-    {
-      "title": "Adventskalender Mandelmann",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender%20Mandelmann.gme"
-    },
-    {
-      "title": "Adventskalender Waldweihnacht",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender%20Waldweihnacht.gme"
-    },
-    {
-      "title": "Adventskalender Weihnachtsbaeckerei",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender%20Weihnachtsbaeckerei.gme"
-    },
-    {
-      "title": "Adventskalender Weihnachtsdorf",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender_Weihnachtsdorf.gme"
-    },
-    {
-      "title": "Adventskalender Weihnachtswerkstatt",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender_Weihnachtswerkstatt.gme"
-    },
-    {
-      "title": "Alle meine Tiere",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Alle%20meine%20Tiere.gme"
-    },
-    {
-      "title": "Alle meine Tierkinder",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Alle%20meine%20Tierkinder.gme"
-    },
-    {
-      "title": "Alles ueber den Koerper",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Alles_ueber_den_Koerper.gme"
-    },
-    {
-      "title": "Alles ueber die Musik",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Alles_ueber_die_Musik.gme"
-    },
-    {
-      "title": "Amelie Amie und die Sache mit der Vielfalt",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Amelie_Amie_und_die_Sache_mit_der_Vielfalt.gme"
-    },
-    {
-      "title": "Auf dem Bauernhof",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Auf_dem_Bauernhof.gme"
-    },
-    {
-      "title": "Bei der Feuerwehr",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Bei_der_Feuerwehr.gme"
-    },
-    {
-      "title": "Bei der Polizei",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Bei_der_Polizei.gme"
-    },
-    {
-      "title": "Bilderlexikon Tiere",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Bilderlexikon%20Tiere.gme"
-    },
-    {
-      "title": "Bluey Aufraeum Spass",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Bluey_Aufraeum_Spass.gme"
-    },
-    {
-      "title": "Briefmarke Sponge Bob",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Briefmarke_SpongeBob.gme"
-    },
-    {
-      "title": "Buchstaben",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/LSW_Buchstaben.gme"
-    },
-    {
-      "title": "Cars Buch",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Cars_Buch.gme"
-    },
-    {
-      "title": "Cars Das rasante Rennspiel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Cars-Das_rasante_Rennspiel.gme"
-    },
-    {
-      "title": "Create Elfen brauchen Abenteuer",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Create_Elfen_brauchen_Abenteuer.gme"
-    },
-    {
-      "title": "Darro Drache und die Sache mit dem Mut",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Darro_Drache_und_die_Sache_mit_dem_Mut.gme"
-    },
-    {
-      "title": "Das Geheimnis der Logik Pyramide",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Das_Geheimnis_der_Logik_Pyramide.gme"
-    },
-    {
-      "title": "Das Tal der Tempel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Das%20Tal%20der%20Tempel.gme"
-    },
-    {
-      "title": "Das versunkene Logikland",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Das%20versunkene%20Logikland.gme"
-    },
-    {
-      "title": "Dein Koerper und Du",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Dein%20Koerper%20und%20Du.gme"
-    },
-    {
-      "title": "Der hungrige Zahlenroboter",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Der%20hungrige%20Zahlenroboter.gme"
-    },
-    {
-      "title": "Der interaktive Globus",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Der%20interaktive%20Globus.gme"
-    },
-    {
-      "title": "Der interaktive Wissens Globus",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Der_interaktive_Wissens-Globus.gme"
-    },
-    {
-      "title": "Der Millionencoup",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Der%20Millionencoup.gme"
-    },
-    {
-      "title": "Der verrueckte Rechen Zoo",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Der_verrueckte_Rechen-Zoo.gme"
-    },
-    {
-      "title": "Der Weltraum",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Der_Weltraum.gme"
-    },
-    {
-      "title": "Die Eiskoenigin Buch",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die_Eiskoenigin_Buch.gme"
-    },
-    {
-      "title": "Die Eiskoenigin Verdrehtes Wettlaufspiel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die_Eiskoenigin_Verdrehtes_Wettlaufspiel.gme"
-    },
-    {
-      "title": "Die Erde",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die_Erde.gme"
-    },
-    {
-      "title": "Die galaktische Weltraum Mission",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/CREATE_Die_galaktische_WeltraumMission.gme"
-    },
-    {
-      "title": "Die geheimnisvolle Maske",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die%20geheimnisvolle%20Maske.gme"
-    },
-    {
-      "title": "Die große Wimmelreise der Tiere",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die_gro%C3%9Fe_Wimmelreise_der_Tiere.gme"
-    },
-    {
-      "title": "Die große Wimmelreise der Tiere RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die_gro%C3%9Fe_Wimmelreise_der_Tiere_RL.gme"
-    },
-    {
-      "title": "Die internationale Sprachen Rallye",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die%20internationale%20Sprachen-Rallye.gme"
-    },
-    {
-      "title": "Die magische Insel der Tiere",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/CREATE_Die_magische_Insel_der_Tiere.gme"
-    },
-    {
-      "title": "Die turbulente Zeitreise",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die%20turbulente%20Zeitreise.gme"
-    },
-    {
-      "title": "Die verrueckte Weltreise",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die%20verrueckte%20Weltreise.gme"
-    },
-    {
-      "title": "Die verrueckte Wettermaschine",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die%20verrueckte%20Wettermaschine.gme"
-    },
-    {
-      "title": "Die Welt der Technik",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die_Welt_der_Technik.gme"
-    },
-    {
-      "title": "Die Welt des Fussballs",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Die_Welt_des_Fussballs.gme"
-    },
-    {
-      "title": "Dinosaurier",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Dinosaurier.gme"
-    },
-    {
-      "title": "Drachenwald",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/SMART_Drachenwald.gme"
-    },
-    {
-      "title": "Dschungel Olympiade",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Dschungel-Olympiade.gme"
-    },
-    {
-      "title": "Duell der Superquizzer",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Duell-der-Superquizzer.gme"
-    },
-    {
-      "title": "Englisch",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/LSW_Englisch.gme"
-    },
-    {
-      "title": "Englisch Detektive",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Englisch-Detektive.gme"
-    },
-    {
-      "title": "Erste Buchstaben",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Erste%20Buchstaben.gme"
-    },
-    {
-      "title": "erste Puzzles Bauernhoftiere",
-      "isbn": "",
-      "ean": "",
-      "article": "",
+      "article": "301",
       "url": "https://cdn.ravensburger.de/db/applications/3_erste_Puzzles_Bauernhoftiere.gme"
     },
     {
-      "title": "erste Puzzles Fahrzeuge",
+      "id": "302",
+      "version": "20250319",
+      "title": "3 erste Puzzles Fahrzeuge",
+      "file_name": "3_erste_Puzzles_Fahrzeuge",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "302",
       "url": "https://cdn.ravensburger.de/db/applications/3_erste_Puzzles_Fahrzeuge.gme"
     },
     {
-      "title": "Erste Zahlen",
+      "id": "306",
+      "version": "20250509",
+      "title": "Abenteuer Grosswerden Liv geht aufs Toepfchen",
+      "file_name": "Abenteuer_Grosswerden_Liv_geht_aufs_Toepfchen",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Erste%20Zahlen.gme"
+      "article": "306",
+      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Grosswerden_Liv_geht_aufs_Toepfchen.gme"
     },
     {
-      "title": "Erstes Englisch",
+      "id": "305",
+      "version": "20250527",
+      "title": "Abenteuer Grosswerden Piet kommt in den Kindergarten",
+      "file_name": "Abenteuer_Grosswerden_Piet_kommt_in_den_Kindergarten",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Erstes_Englisch.gme"
+      "article": "305",
+      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Grosswerden_Piet_kommt_in_den_Kindergarten.gme"
     },
     {
-      "title": "Expedition Wissen Aegypten",
+      "id": "330",
+      "version": "20260514",
+      "title": "Abenteuer Grosswerden Smilla lernt ein gutes Miteinander",
+      "file_name": "Abenteuer_Grosswerden_Smilla_lernt_ein_gutes_Miteinander",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Aegypten.gme"
+      "article": "330",
+      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Grosswerden_Smilla_lernt_ein_gutes_Miteinander.gme"
     },
     {
-      "title": "Expedition Wissen Dinosaurier",
+      "id": "183",
+      "version": "20200716",
+      "title": "Abenteuer Supermarkt",
+      "file_name": "Abenteuer_Supermarkt",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Dinosaurier.gme"
+      "article": "183",
+      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer_Supermarkt.gme"
     },
     {
-      "title": "Expedition Wissen Musik",
+      "id": "9",
+      "version": "20180131",
+      "title": "Abenteuer Tierwelt",
+      "file_name": "Abenteuer Tierwelt",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Musik.gme"
+      "article": "9",
+      "url": "https://cdn.ravensburger.de/db/applications/Abenteuer%20Tierwelt.gme"
     },
     {
-      "title": "Expedition Wissen Weltraum",
+      "id": "70",
+      "version": "20141120",
+      "title": "Advenstkalender Wichtelwald",
+      "file_name": "Advenstkalender Wichtelwald",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Weltraum.gme"
+      "article": "70",
+      "url": "https://cdn.ravensburger.de/db/applications/Advenstkalender%20Wichtelwald.gme"
     },
     {
-      "title": "Fahrzeuge in der Stadt",
+      "id": "60",
+      "version": "20141021",
+      "title": "Adventskalender Mandelmann",
+      "file_name": "Adventskalender Mandelmann",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Fahrzeuge_in_der_Stadt.gme"
+      "article": "60",
+      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender%20Mandelmann.gme"
     },
     {
-      "title": "Fahrzeuge in der Stadt RL",
+      "id": "99",
+      "version": "20161207",
+      "title": "Adventskalender Waldweihnacht",
+      "file_name": "Adventskalender Waldweihnacht",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Fahrzeuge_in_der_Stadt_RL.gme"
+      "article": "99",
+      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender%20Waldweihnacht.gme"
     },
     {
-      "title": "Faszinierende Fahrzeuge",
+      "id": "89",
+      "version": "20150817",
+      "title": "Adventskalender Weihnachtsbaeckerei",
+      "file_name": "Adventskalender Weihnachtsbaeckerei",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Faszinierende_Fahrzeuge.gme"
+      "article": "89",
+      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender%20Weihnachtsbaeckerei.gme"
     },
     {
-      "title": "Ferien auf dem Reiterhof",
+      "id": "104",
+      "version": "20170728",
+      "title": "Adventskalender Weihnachtsdorf",
+      "file_name": "Adventskalender_Weihnachtsdorf",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "104",
+      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender_Weihnachtsdorf.gme"
+    },
+    {
+      "id": "130",
+      "version": "20180827",
+      "title": "Adventskalender Weihnachtswerkstatt",
+      "file_name": "Adventskalender_Weihnachtswerkstatt",
+      "isbn": "",
+      "ean": "",
+      "article": "130",
+      "url": "https://cdn.ravensburger.de/db/applications/Adventskalender_Weihnachtswerkstatt.gme"
+    },
+    {
+      "id": "100",
+      "version": "20170315",
+      "title": "Alle meine Tiere",
+      "file_name": "Alle meine Tiere",
+      "isbn": "",
+      "ean": "",
+      "article": "100",
+      "url": "https://cdn.ravensburger.de/db/applications/Alle%20meine%20Tiere.gme"
+    },
+    {
+      "id": "220",
+      "version": "20250821",
+      "title": "Alle meine Tierkinder",
+      "file_name": "Alle meine Tierkinder",
+      "isbn": "",
+      "ean": "",
+      "article": "220",
+      "url": "https://cdn.ravensburger.de/db/applications/Alle%20meine%20Tierkinder.gme"
+    },
+    {
+      "id": "171",
+      "version": "20200420",
+      "title": "Alles ueber die Musik",
+      "file_name": "Alles_ueber_die_Musik",
+      "isbn": "",
+      "ean": "",
+      "article": "171",
+      "url": "https://cdn.ravensburger.de/db/applications/Alles_ueber_die_Musik.gme"
+    },
+    {
+      "id": "295",
+      "version": "20250514",
+      "title": "Amelie Amie und die Sache mit der Vielfalt",
+      "file_name": "Amelie_Amie_und_die_Sache_mit_der_Vielfalt",
+      "isbn": "",
+      "ean": "",
+      "article": "295",
+      "url": "https://cdn.ravensburger.de/db/applications/Amelie_Amie_und_die_Sache_mit_der_Vielfalt.gme"
+    },
+    {
+      "id": "311",
+      "version": "20250703",
+      "title": "Bei der Polizei",
+      "file_name": "Bei_der_Polizei",
+      "isbn": "",
+      "ean": "",
+      "article": "311",
+      "url": "https://cdn.ravensburger.de/db/applications/Bei_der_Polizei.gme"
+    },
+    {
+      "id": "20",
+      "version": "20111026",
+      "title": "Bilderlexikon Tiere",
+      "file_name": "Bilderlexikon Tiere",
+      "isbn": "",
+      "ean": "",
+      "article": "20",
+      "url": "https://cdn.ravensburger.de/db/applications/Bilderlexikon%20Tiere.gme"
+    },
+    {
+      "id": "310",
+      "version": "20260115",
+      "title": "Bluey Aufraeum Spass",
+      "file_name": "Bluey_Aufraeum_Spass",
+      "isbn": "",
+      "ean": "",
+      "article": "310",
+      "url": "https://cdn.ravensburger.de/db/applications/Bluey_Aufraeum_Spass.gme"
+    },
+    {
+      "id": "322",
+      "version": "20260226",
+      "title": "Briefmarke Sponge Bob",
+      "file_name": "Briefmarke_SpongeBob",
+      "isbn": "",
+      "ean": "",
+      "article": "322",
+      "url": "https://cdn.ravensburger.de/db/applications/Briefmarke_SpongeBob.gme"
+    },
+    {
+      "id": "135",
+      "version": "20190118",
+      "title": "Cars Buch",
+      "file_name": "Cars_Buch",
+      "isbn": "",
+      "ean": "",
+      "article": "135",
+      "url": "https://cdn.ravensburger.de/db/applications/Cars_Buch.gme"
+    },
+    {
+      "id": "160",
+      "version": "20200316",
+      "title": "Cars Das rasante Rennspiel",
+      "file_name": "Cars-Das_rasante_Rennspiel",
+      "isbn": "",
+      "ean": "",
+      "article": "160",
+      "url": "https://cdn.ravensburger.de/db/applications/Cars-Das_rasante_Rennspiel.gme"
+    },
+    {
+      "id": "158",
+      "version": "20190527",
+      "title": "CREATE Die galaktische Weltraum Mission",
+      "file_name": "CREATE_Die_galaktische_WeltraumMission",
+      "isbn": "",
+      "ean": "",
+      "article": "158",
+      "url": "https://cdn.ravensburger.de/db/applications/CREATE_Die_galaktische_WeltraumMission.gme"
+    },
+    {
+      "id": "142",
+      "version": "20180828",
+      "title": "CREATE Die magische Insel der Tiere",
+      "file_name": "CREATE_Die_magische_Insel_der_Tiere",
+      "isbn": "",
+      "ean": "",
+      "article": "142",
+      "url": "https://cdn.ravensburger.de/db/applications/CREATE_Die_magische_Insel_der_Tiere.gme"
+    },
+    {
+      "id": "164",
+      "version": "20190822",
+      "title": "Create Elfen brauchen Abenteuer",
+      "file_name": "Create_Elfen_brauchen_Abenteuer",
+      "isbn": "",
+      "ean": "",
+      "article": "164",
+      "url": "https://cdn.ravensburger.de/db/applications/Create_Elfen_brauchen_Abenteuer.gme"
+    },
+    {
+      "id": "178",
+      "version": "20200825",
+      "title": "CREATE Ferien auf dem Reiterhof",
+      "file_name": "CREATE_Ferien_auf_dem_Reiterhof",
+      "isbn": "",
+      "ean": "",
+      "article": "178",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Ferien_auf_dem_Reiterhof.gme"
     },
     {
-      "title": "Frozen Buch RL",
+      "id": "150",
+      "version": "20190529",
+      "title": "CREATE Kreative Bildergeschichten",
+      "file_name": "CREATE_Kreative_Bildergeschichten",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Frozen%20Buch_RL.gme"
-    },
-    {
-      "title": "Geheimnis der Zahleninsel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Geheimnis%20der%20Zahleninsel.gme"
-    },
-    {
-      "title": "Globus puzzleball",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Globus%20puzzleball.gme"
-    },
-    {
-      "title": "Grundschulwoerterbuch Englisch",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Grundschulwoerterbuch%20Englisch.gme"
-    },
-    {
-      "title": "Grundschulwoerterbuch Englisch RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Grundschulwoerterbuch_Englisch_RL.gme"
-    },
-    {
-      "title": "Heute gehen wir einkaufen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Heute_gehen_wir_einkaufen.gme"
-    },
-    {
-      "title": "Heute gehen wir einkaufen RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Heute_gehen_wir_einkaufen_RL.gme"
-    },
-    {
-      "title": "Iggy Igel und die Sache mit der Freundschaft",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Iggy_Igel_und_die_Sache_mit_der_Freundschaft.gme"
-    },
-    {
-      "title": "In Deutschland unterwegs",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/In%20Deutschland%20unterwegs.gme"
-    },
-    {
-      "title": "junior Bagger",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_junior_Bagger.gme"
-    },
-    {
-      "title": "junior Dinosaurier",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_junior_Dinosaurier.gme"
-    },
-    {
-      "title": "Kira Katze und die Sache mit dem Streit",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Kira_Katze_und_die_Sache_mit_dem_Streit.gme"
-    },
-    {
-      "title": "Konzentration und Wahrnehmung",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/LSW_Konzentration_und_Wahrnehmung.gme"
-    },
-    {
-      "title": "Kreative Bildergeschichten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
+      "article": "150",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Kreative_Bildergeschichten.gme"
     },
     {
-      "title": "Kronjuwelen",
+      "id": "184",
+      "version": "20200521",
+      "title": "CREATE MSA Superhelden",
+      "file_name": "CREATE_MSA_Superhelden",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/SMART_Kronjuwelen.gme"
-    },
-    {
-      "title": "Kunterbuntes Tanz Theater",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Kunterbuntes_Tanz-Theater.gme"
-    },
-    {
-      "title": "Lenny Lamm und die Sache mit der Wut",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lenny_Lamm_und_die_Sache_mit_der_Wut.gme"
-    },
-    {
-      "title": "Lern mit mir Das kleine 1x1",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir-Das_kleine_1x1.gme"
-    },
-    {
-      "title": "Lern mit mir Deutsch Klasse 1",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Deutsch%20-%20Klasse%201.gme"
-    },
-    {
-      "title": "Lern mit mir Deutsch Klasse 1 RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir_Deutsch_Klasse_1_RL.gme"
-    },
-    {
-      "title": "Lern mit mir Deutsch Klasse 2",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Deutsch%20-%20Klasse%202.gme"
-    },
-    {
-      "title": "Lern mit mir Deutschland",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir_Deutschland.gme"
-    },
-    {
-      "title": "Lern mit mir Mathe Klasse 1",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Mathe%20-%20Klasse%201.gme"
-    },
-    {
-      "title": "Lern mit mir Mathe Klasse 1 RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir_Mathe_Klasse_1_RL.gme"
-    },
-    {
-      "title": "Lern mit mir Mathe Klasse 2",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Mathe%20-%20Klasse%202.gme"
-    },
-    {
-      "title": "Leselauschabenteuer Dino Stadt",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leselauschabenteuer_Dino-Stadt.gme"
-    },
-    {
-      "title": "Leselauschabenteuer Tiefsee",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leselauschabenteuer_Tiefsee.gme"
-    },
-    {
-      "title": "Leselauschabenteuer Zauberwald",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leselauschabenteuer_Zauberwald.gme"
-    },
-    {
-      "title": "Leserabe Drache",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Drache.gme"
-    },
-    {
-      "title": "Leserabe Feen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Feen.gme"
-    },
-    {
-      "title": "Leserabe Fussball",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Fussball.gme"
-    },
-    {
-      "title": "Leserabe Piraten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Piraten.gme"
-    },
-    {
-      "title": "Leserabe Pony",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Pony.gme"
-    },
-    {
-      "title": "Leserabe Vampir",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Vampir.gme"
-    },
-    {
-      "title": "Lexikon",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Lexikon.gme"
-    },
-    {
-      "title": "Lexikon RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Lexikon_RL.gme"
-    },
-    {
-      "title": "Liedertafel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Liedertafel.gme"
-    },
-    {
-      "title": "Logisches Denken",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/LSW_LogischesDenken.gme"
-    },
-    {
-      "title": "Logisches Denken",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Logisches%20Denken.gme"
-    },
-    {
-      "title": "Magors Lesezauber",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Magors%20Lesezauber.gme"
-    },
-    {
-      "title": "Mein erstes Bildwoerterbuch Deutsch Englisch",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_erstes_Bildwoerterbuch_DeutschEnglisch.gme"
-    },
-    {
-      "title": "Mein grosses Bilderlexikon",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein%20grosses%20Bilderlexikon.gme"
-    },
-    {
-      "title": "Mein großer Adventskalender",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein%20gro%C3%9Fer%20Adventskalender.gme"
-    },
-    {
-      "title": "Mein großer Adventskalender RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_gro%C3%9Fer_Adventskalender_RL.gme"
-    },
-    {
-      "title": "Mein interaktiver Junior Globus",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_interaktiver_Junior_Globus.gme"
-    },
-    {
-      "title": "Mein interaktiver Junior Globus RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_interaktiver_Junior_Globus_RL.gme"
-    },
-    {
-      "title": "Mein Lieder Spiel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Lieder-Spiel.gme"
-    },
-    {
-      "title": "Mein Wetter",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Wetter.gme"
-    },
-    {
-      "title": "Mein Wetter RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Wetter_RL.gme"
-    },
-    {
-      "title": "Mein Wimmelbuch",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Wimmelbuch.gme"
-    },
-    {
-      "title": "Mein Woerter Bilderbuch Baustelle",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Baustelle.gme"
-    },
-    {
-      "title": "Mein Woerter Bilderbuch Kindergarten RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Kindergarten_RL.gme"
-    },
-    {
-      "title": "Mein Woerter Bilderbuch Tiere RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Tiere_RL.gme"
-    },
-    {
-      "title": "Mein Woerter Bilderbuch Unser Zuhause",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein%20Woerter-Bilderbuch%20Unser%20Zuhause.gme"
-    },
-    {
-      "title": "Mein Woerter Bilderbuch Unser Zuhause RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Unser_Zuhause_RL.gme"
-    },
-    {
-      "title": "Mein Woerter Bilderbuch Unterwegs RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Unterwegs_RL.gme"
-    },
-    {
-      "title": "Mein Woerter Bilderbuch XXL RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_XXL_RL.gme"
-    },
-    {
-      "title": "Mein Woerterbilderbuch XXL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerterbilderbuch_XXL.gme"
-    },
-    {
-      "title": "Mein Wörter Bilderbuch Kindergarten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_W%C3%B6rter_Bilderbuch_Kindergarten.gme"
-    },
-    {
-      "title": "Mein Wörter Bilderbuch Tiere",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_W%C3%B6rter_Bilderbuch_Tiere.gme"
-    },
-    {
-      "title": "Mein Wörter Bilderbuch Unterwegs",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein%20W%C3%B6rter-Bilderbuch%20Unterwegs.gme"
-    },
-    {
-      "title": "Mein Zuhause",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mein_Zuhause.gme"
-    },
-    {
-      "title": "Meine Farben und Formen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_Farben_und_Formen.gme"
-    },
-    {
-      "title": "Meine schoensten Englischen Kinderlieder",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Englischen_Kinderlieder.gme"
-    },
-    {
-      "title": "Meine schoensten Englischen Kinderlieder RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Englischen_Kinderlieder_RL.gme"
-    },
-    {
-      "title": "Meine schoensten Kinderlieder",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine%20schoensten%20Kinderlieder.gme"
-    },
-    {
-      "title": "Meine schoensten Kinderlieder RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Kinderlieder_RL.gme"
-    },
-    {
-      "title": "Meine schoensten Lieder fuer unterwegs",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Lieder_fuer_unterwegs.gme"
-    },
-    {
-      "title": "Meine schoensten Lieder fuer unterwegs RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Lieder_fuer_unterwegs_RL.gme"
-    },
-    {
-      "title": "Meine schoensten Maerchen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Maerchen.gme"
-    },
-    {
-      "title": "Meine schoensten Maerchen RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Maerchen_RL.gme"
-    },
-    {
-      "title": "Meine schoensten Weihnachtslieder RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Weihnachtslieder_RL.gme"
-    },
-    {
-      "title": "Meine schoensten Weihnachtsmaerchen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Weihnachtsmaerchen.gme"
-    },
-    {
-      "title": "Meine schoensten Weihnachtsmaerchen RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Weihnachtsmaerchen_RL.gme"
-    },
-    {
-      "title": "Meine schönsten Weihnachtslieder",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Meine%20sch%C3%B6nsten%20Weihnachtslieder.gme"
-    },
-    {
-      "title": "Merken und Konzentrieren",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Merken%20und%20Konzentrieren.gme"
-    },
-    {
-      "title": "mini Spielwelt Feuerwehr Gefahrguteinsatz",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/mini%20Spielwelt%20Feuerwehr%20Gefahrguteinsatz.gme"
-    },
-    {
-      "title": "mini Spielwelt Polizei SEK Einsatz",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/mini%20Spielwelt%20Polizei%20SEK-Einsatz.gme"
-    },
-    {
-      "title": "mini Spielwelt Polizei Verkehrspolizei",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/mini_Spielwelt_Polizei_Verkehrspolizei.gme"
-    },
-    {
-      "title": "Mission im Lesedschungel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mission%20im%20Lesedschungel.gme"
-    },
-    {
-      "title": "Mitmach Abenteuer",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Mitmach-Abenteuer.gme"
-    },
-    {
-      "title": "Monsterstarke Musikschule",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Monsterstarke%20Musikschule.gme"
-    },
-    {
-      "title": "MSA Superhelden",
-      "isbn": "",
-      "ean": "",
-      "article": "",
+      "article": "184",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_MSA_Superhelden.gme"
     },
     {
-      "title": "MSA Zauberschule",
+      "id": "188",
+      "version": "20200824",
+      "title": "CREATE MSA Zauberschule",
+      "file_name": "CREATE_MSA_Zauberschule",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "188",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_MSA_Zauberschule.gme"
     },
     {
-      "title": "Musik Spass",
+      "id": "143",
+      "version": "20180828",
+      "title": "CREATE Schatzsuche im Dschungel",
+      "file_name": "CREATE_Schatzsuche_im_Dschungel",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Musik_Spass.gme"
-    },
-    {
-      "title": "Patrol Rettungseinsatz",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/PAW_Patrol_Rettungseinsatz.gme"
-    },
-    {
-      "title": "Pocket Wissen Baustellenfahrzeuge",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Baustellenfahrzeuge.gme"
-    },
-    {
-      "title": "Pocket Wissen Dinosaurier",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Dinosaurier.gme"
-    },
-    {
-      "title": "Pocket Wissen Pferde und Ponys",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Pferde%20und%20Ponys.gme"
-    },
-    {
-      "title": "Pocket Wissen Tiere Im Garten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/PocketWissen_TiereImGarten.gme"
-    },
-    {
-      "title": "Pocket Wissen Wale und Delfine",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Wale%20und%20Delfine.gme"
-    },
-    {
-      "title": "Pocketwissen Ballett",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Ballett.gme"
-    },
-    {
-      "title": "Pocketwissen Feuerwehr",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Feuerwehr.gme"
-    },
-    {
-      "title": "Pocketwissen Koerper",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Koerper.gme"
-    },
-    {
-      "title": "Pocketwissen Tierkinder",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Tierkinder.gme"
-    },
-    {
-      "title": "Polizei",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Polizei.gme"
-    },
-    {
-      "title": "Puzzle Baustelle",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Baustelle.gme"
-    },
-    {
-      "title": "Puzzle Deutschland",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Deutschland.gme"
-    },
-    {
-      "title": "Puzzle Einsatz",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Einsatz.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Bauernhof",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Bauernhof.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Bauernhof RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Bauernhof_RL.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Baustelle",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Baustelle.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Baustelle RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Baustelle_RL.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Die Biene Maja",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Biene_Maja.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Die Biene Maja RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Biene_Maja_RL.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Die Eiskoenigin",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Eiskoenigin.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Die Eiskoenigin RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Eiskoenigin_RL.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Dinosaurier",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Dinosaurier.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Feuerwehrmann Sam",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Feuerwehrmann_Sam.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Feuerwehrmann Sam RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Feuerwehrmann_Sam_RL.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Gabbys Dollhouse",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Gabbys_Dollhouse.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Muellabfuhr",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Muellabfuhr.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Paw Patrol",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Paw_Patrol.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Paw Patrol RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Paw_Patrol_RL.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Peppa Pig",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_PeppaPig.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Rettungseinsatz RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Rettungseinsatz_RL.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Zoo",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Zoo.gme"
-    },
-    {
-      "title": "Puzzle Entdecker Zoo RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Zoo_RL.gme"
-    },
-    {
-      "title": "Puzzle Im Zoo",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Im%20Zoo.gme"
-    },
-    {
-      "title": "Puzzle Kinderarzt",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Kinderarzt.gme"
-    },
-    {
-      "title": "Puzzle Ponyhof",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Ponyhof.gme"
-    },
-    {
-      "title": "Puzzle Ritterburg",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Ritterburg.gme"
-    },
-    {
-      "title": "Puzzlefuerkleine Entdecker Rettungseinsatz",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/PuzzlefuerkleineEntdecker_Rettungseinsatz.gme"
-    },
-    {
-      "title": "Puzzlekarte",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Puzzlekarte.gme"
-    },
-    {
-      "title": "Quer durch Europa",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quer%20durch%20Europa.gme"
-    },
-    {
-      "title": "Quiz Aegypten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Aegypten.gme"
-    },
-    {
-      "title": "Quiz Dinosaurier",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Dinosaurier.gme"
-    },
-    {
-      "title": "Quiz Insekten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Insekten.gme"
-    },
-    {
-      "title": "Quiz Naturgewalten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Naturgewalten.gme"
-    },
-    {
-      "title": "Quiz Roboter",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Roboter.gme"
-    },
-    {
-      "title": "Quiz Spezialfahrzeuge",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Spezialfahrzeuge.gme"
-    },
-    {
-      "title": "Quiz Sport",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Sport.gme"
-    },
-    {
-      "title": "Quiz Tierrekorde",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Tierrekorde.gme"
-    },
-    {
-      "title": "Quiz Unsere Voegel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Unsere_Voegel.gme"
-    },
-    {
-      "title": "Quiz Unter Wasser",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quiz_UnterWasser.gme"
-    },
-    {
-      "title": "Quiz Weltraum",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Weltraum.gme"
-    },
-    {
-      "title": "Raetselspass auf dem Bauernhof",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Raetselspass_auf_dem_Bauernhof.gme"
-    },
-    {
-      "title": "Raetselspass auf dem Bauernhof RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Raetselspass_auf_dem_Bauernhof_RL.gme"
-    },
-    {
-      "title": "Ratespass auf Reisen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Ratespass%20auf%20Reisen.gme"
-    },
-    {
-      "title": "Rechenspass mit Taschengeld",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Rechenspass%20mit%20Taschengeld.gme"
-    },
-    {
-      "title": "Reise durch die Jahreszeiten",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Reise%20durch%20die%20Jahreszeiten.gme"
-    },
-    {
-      "title": "Rekorde im Tierreich",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Rekorde%20im%20Tierreich.gme"
-    },
-    {
-      "title": "Rekorde im Tierreich Happy Meal Edition",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Rekorde_im_Tierreich-HappyMeal-Edition.gme"
-    },
-    {
-      "title": "REWE Weihnachtssticker",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/REWE%20Weihnachtssticker.gme"
-    },
-    {
-      "title": "Rolf Zuckowskis Liederwelt",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Rolf_Zuckowskis_Liederwelt.gme"
-    },
-    {
-      "title": "Rund um die Uhr",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Rund%20um%20die%20Uhr.gme"
-    },
-    {
-      "title": "Schatzsuche im Dschungel",
-      "isbn": "",
-      "ean": "",
-      "article": "",
+      "article": "143",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Schatzsuche_im_Dschungel.gme"
     },
     {
-      "title": "Schatzsuche in der Buchstabenburg",
+      "id": "120",
+      "version": "20180921",
+      "title": "CREATE Sound Quiz",
+      "file_name": "CREATE_Sound-Quiz",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Schatzsuche%20in%20der%20Buchstabenburg.gme"
-    },
-    {
-      "title": "Schatzsuche in der Buchstabenburg RL",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Schatzsuche%20in%20der%20Buchstabenburg_RL.gme"
-    },
-    {
-      "title": "Schnellstart Anleitung",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Schnellstart-Anleitung.gme"
-    },
-    {
-      "title": "Sicher durch den Strassenverkehr",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Sicher_durch_den_Strassenverkehr.gme"
-    },
-    {
-      "title": "Smarties",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Smarties.gme"
-    },
-    {
-      "title": "Sound Quiz",
-      "isbn": "",
-      "ean": "",
-      "article": "",
+      "article": "120",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Sound-Quiz.gme"
     },
     {
-      "title": "Spiele Erfinder",
+      "id": "185",
+      "version": "20200930",
+      "title": "CREATE Spiele Erfinder",
+      "file_name": "CREATE_SpieleErfinder",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "185",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_SpieleErfinder.gme"
     },
     {
-      "title": "Spielfiguren Amerika",
+      "id": "138",
+      "version": "20180822",
+      "title": "CREATE Sticker Elfen",
+      "file_name": "CREATE_Sticker_Elfen",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Amerika.gme"
-    },
-    {
-      "title": "Spielfiguren Asien Australien",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_AsienAustralien.gme"
-    },
-    {
-      "title": "Spielfiguren Dinosaurier",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Dinosaurier.gme"
-    },
-    {
-      "title": "Spielfiguren Pferde",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Pferde.gme"
-    },
-    {
-      "title": "Spielfiguren Reiterhof",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Reiterhof.gme"
-    },
-    {
-      "title": "Spielfiguren Zoo",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Zoo.gme"
-    },
-    {
-      "title": "Spielfiguren1",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren1.gme"
-    },
-    {
-      "title": "Spielfiguren2",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren2.gme"
-    },
-    {
-      "title": "Spielfiguren3",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren3.gme"
-    },
-    {
-      "title": "Spielwelt Autorennen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Autorennen.gme"
-    },
-    {
-      "title": "Spielwelt Einkaufszentrum",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Einkaufszentrum.gme"
-    },
-    {
-      "title": "Spielwelt Feuerwehr",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Feuerwehr.gme"
-    },
-    {
-      "title": "Spielwelt Krankenhaus",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Krankenhaus.gme"
-    },
-    {
-      "title": "Spielwelt Polizei",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Polizei.gme"
-    },
-    {
-      "title": "Spielwelt Verkehrsschule",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Verkehrsschule.gme"
-    },
-    {
-      "title": "Sprach Hoernchen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Sprach_Hoernchen.gme"
-    },
-    {
-      "title": "Sprichst Du Englisch",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Sprichst_Du_Englisch.gme"
-    },
-    {
-      "title": "Star Wars Episode I VI",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Star%20Wars%20-%20Episode%20I-VI.gme"
-    },
-    {
-      "title": "Star Wars Episode VII",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Star%20Wars%20-%20Episode%20VII.gme"
-    },
-    {
-      "title": "Star Wars Weg der Jedi",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Star%20Wars%20-%20Weg%20der%20Jedi.gme"
-    },
-    {
-      "title": "Sticker Elfen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
+      "article": "138",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Sticker_Elfen.gme"
     },
     {
-      "title": "Sticker Lustige Tiere",
+      "id": "139",
+      "version": "20180820",
+      "title": "CREATE Sticker Lustige Tiere",
+      "file_name": "CREATE_Sticker_LustigeTiere",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "139",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Sticker_LustigeTiere.gme"
     },
     {
-      "title": "Sticker Meerestiere",
+      "id": "140",
+      "version": "20180822",
+      "title": "CREATE Sticker Meerestiere",
+      "file_name": "CREATE_Sticker_Meerestiere",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "140",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Sticker_Meerestiere.gme"
     },
     {
-      "title": "Sticker Weltall",
+      "id": "141",
+      "version": "20180823",
+      "title": "CREATE Sticker Weltall",
+      "file_name": "CREATE_Sticker_Weltall",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "141",
       "url": "https://cdn.ravensburger.de/db/applications/CREATE_Sticker_Weltall.gme"
     },
     {
-      "title": "Stickerbogen Starterset",
+      "id": "279",
+      "version": "20240229",
+      "title": "Darro Drache und die Sache mit dem Mut",
+      "file_name": "Darro_Drache_und_die_Sache_mit_dem_Mut",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Stickerbogen_Starterset.gme"
+      "article": "279",
+      "url": "https://cdn.ravensburger.de/db/applications/Darro_Drache_und_die_Sache_mit_dem_Mut.gme"
     },
     {
-      "title": "Suchen und Entdecken Die Jahreszeiten",
+      "id": "176",
+      "version": "20221116",
+      "title": "Das Geheimnis der Logik Pyramide",
+      "file_name": "Das_Geheimnis_der_Logik_Pyramide",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken_Die_Jahreszeiten.gme"
+      "article": "176",
+      "url": "https://cdn.ravensburger.de/db/applications/Das_Geheimnis_der_Logik_Pyramide.gme"
     },
     {
-      "title": "Suchen und Entdecken Fahrzeuge",
+      "id": "43",
+      "version": "20141017",
+      "title": "Das Tal der Tempel",
+      "file_name": "Das Tal der Tempel",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken_Fahrzeuge.gme"
+      "article": "43",
+      "url": "https://cdn.ravensburger.de/db/applications/Das%20Tal%20der%20Tempel.gme"
     },
     {
-      "title": "Suchen und Entdecken Meine Tiere",
+      "id": "39",
+      "version": "20141017",
+      "title": "Das versunkene Logikland",
+      "file_name": "Das versunkene Logikland",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken_Meine_Tiere.gme"
+      "article": "39",
+      "url": "https://cdn.ravensburger.de/db/applications/Das%20versunkene%20Logikland.gme"
     },
     {
-      "title": "Suchen und Entdecken Meine Welt",
+      "id": "61",
+      "version": "20210611",
+      "title": "Dein Koerper und Du",
+      "file_name": "Dein Koerper und Du",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken-Meine_Welt.gme"
+      "article": "61",
+      "url": "https://cdn.ravensburger.de/db/applications/Dein%20Koerper%20und%20Du.gme"
     },
     {
-      "title": "Tief im Woerter Meer",
+      "id": "64",
+      "version": "20141105",
+      "title": "Der hungrige Zahlenroboter",
+      "file_name": "Der hungrige Zahlenroboter",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Tief_im_Woerter_Meer.gme"
+      "article": "64",
+      "url": "https://cdn.ravensburger.de/db/applications/Der%20hungrige%20Zahlenroboter.gme"
     },
     {
-      "title": "Tier Express",
+      "id": "49",
+      "version": "20160721",
+      "title": "Der interaktive Globus",
+      "file_name": "Der interaktive Globus",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/SMART_Tier-Express.gme"
+      "article": "49",
+      "url": "https://cdn.ravensburger.de/db/applications/Der%20interaktive%20Globus.gme"
     },
     {
-      "title": "Tier Set Dinosaurier",
+      "id": "230",
+      "version": "20240508",
+      "title": "Der interaktive Wissens Globus",
+      "file_name": "Der_interaktive_Wissens-Globus",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/TierSet_Dinosaurier.gme"
+      "article": "230",
+      "url": "https://cdn.ravensburger.de/db/applications/Der_interaktive_Wissens-Globus.gme"
     },
     {
-      "title": "Tier Set Falabella",
+      "id": "55",
+      "version": "20141021",
+      "title": "Der Millionencoup",
+      "file_name": "Der Millionencoup",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Tier-Set%20Falabella.gme"
+      "article": "55",
+      "url": "https://cdn.ravensburger.de/db/applications/Der%20Millionencoup.gme"
     },
     {
-      "title": "Tier Set Golden Retriever",
+      "id": "229",
+      "version": "20220926",
+      "title": "Der verrueckte Rechen Zoo",
+      "file_name": "Der_verrueckte_Rechen-Zoo",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Tier-Set%20Golden%20Retriever.gme"
+      "article": "229",
+      "url": "https://cdn.ravensburger.de/db/applications/Der_verrueckte_Rechen-Zoo.gme"
     },
     {
-      "title": "Tier Set Loewen",
+      "id": "281",
+      "version": "20230918",
+      "title": "Der Weltraum",
+      "file_name": "Der_Weltraum",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Tier-Set%20Loewen.gme"
+      "article": "281",
+      "url": "https://cdn.ravensburger.de/db/applications/Der_Weltraum.gme"
     },
     {
-      "title": "Tier Set Tierarzt",
+      "id": "165",
+      "version": "20200401",
+      "title": "Die Eiskoenigin Buch",
+      "file_name": "Die_Eiskoenigin_Buch",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/TierSet_Tierarzt.gme"
+      "article": "165",
+      "url": "https://cdn.ravensburger.de/db/applications/Die_Eiskoenigin_Buch.gme"
     },
     {
-      "title": "Tiere der Welt",
+      "id": "162",
+      "version": "20220421",
+      "title": "Die Eiskoenigin Verdrehtes Wettlaufspiel",
+      "file_name": "Die_Eiskoenigin_Verdrehtes_Wettlaufspiel",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Tiere_der_Welt.gme"
+      "article": "162",
+      "url": "https://cdn.ravensburger.de/db/applications/Die_Eiskoenigin_Verdrehtes_Wettlaufspiel.gme"
     },
     {
-      "title": "Tiere im Zoo",
+      "id": "288",
+      "version": "20250820",
+      "title": "Die Erde",
+      "file_name": "Die_Erde",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Tiere_im_Zoo.gme"
+      "article": "288",
+      "url": "https://cdn.ravensburger.de/db/applications/Die_Erde.gme"
     },
     {
-      "title": "Tiergeraeusche",
+      "id": "22",
+      "version": "20141017",
+      "title": "Die geheimnisvolle Maske",
+      "file_name": "Die geheimnisvolle Maske",
       "isbn": "",
       "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/Tiergeraeusche.gme"
+      "article": "22",
+      "url": "https://cdn.ravensburger.de/db/applications/Die%20geheimnisvolle%20Maske.gme"
     },
     {
-      "title": "Uhr und Zeit",
+      "id": "190",
+      "version": "20200708",
+      "title": "Die große Wimmelreise der Tiere",
+      "file_name": "Die_große_Wimmelreise_der_Tiere",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "190",
+      "url": "https://cdn.ravensburger.de/db/applications/Die_gro%C3%9Fe_Wimmelreise_der_Tiere.gme"
+    },
+    {
+      "id": "243",
+      "version": "20220726",
+      "title": "Die große Wimmelreise der Tiere RL",
+      "file_name": "Die_große_Wimmelreise_der_Tiere_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "243",
+      "url": "https://cdn.ravensburger.de/db/applications/Die_gro%C3%9Fe_Wimmelreise_der_Tiere_RL.gme"
+    },
+    {
+      "id": "66",
+      "version": "20150901",
+      "title": "Die internationale Sprachen Rallye",
+      "file_name": "Die internationale Sprachen-Rallye",
+      "isbn": "",
+      "ean": "",
+      "article": "66",
+      "url": "https://cdn.ravensburger.de/db/applications/Die%20internationale%20Sprachen-Rallye.gme"
+    },
+    {
+      "id": "46",
+      "version": "20141017",
+      "title": "Die turbulente Zeitreise",
+      "file_name": "Die turbulente Zeitreise",
+      "isbn": "",
+      "ean": "",
+      "article": "46",
+      "url": "https://cdn.ravensburger.de/db/applications/Die%20turbulente%20Zeitreise.gme"
+    },
+    {
+      "id": "129",
+      "version": "20210607",
+      "title": "Die verrueckte Weltreise",
+      "file_name": "Die verrueckte Weltreise",
+      "isbn": "",
+      "ean": "",
+      "article": "129",
+      "url": "https://cdn.ravensburger.de/db/applications/Die%20verrueckte%20Weltreise.gme"
+    },
+    {
+      "id": "98",
+      "version": "20160819",
+      "title": "Die verrueckte Wettermaschine",
+      "file_name": "Die verrueckte Wettermaschine",
+      "isbn": "",
+      "ean": "",
+      "article": "98",
+      "url": "https://cdn.ravensburger.de/db/applications/Die%20verrueckte%20Wettermaschine.gme"
+    },
+    {
+      "id": "132",
+      "version": "20190408",
+      "title": "Die Welt der Technik",
+      "file_name": "Die_Welt_der_Technik",
+      "isbn": "",
+      "ean": "",
+      "article": "132",
+      "url": "https://cdn.ravensburger.de/db/applications/Die_Welt_der_Technik.gme"
+    },
+    {
+      "id": "121",
+      "version": "20190319",
+      "title": "Die Welt des Fussballs",
+      "file_name": "Die_Welt_des_Fussballs",
+      "isbn": "",
+      "ean": "",
+      "article": "121",
+      "url": "https://cdn.ravensburger.de/db/applications/Die_Welt_des_Fussballs.gme"
+    },
+    {
+      "id": "127",
+      "version": "20220505",
+      "title": "Dschungel Olympiade",
+      "file_name": "Dschungel-Olympiade",
+      "isbn": "",
+      "ean": "",
+      "article": "127",
+      "url": "https://cdn.ravensburger.de/db/applications/Dschungel-Olympiade.gme"
+    },
+    {
+      "id": "137",
+      "version": "20190215",
+      "title": "Duell der Superquizzer",
+      "file_name": "Duell-der-Superquizzer",
+      "isbn": "",
+      "ean": "",
+      "article": "137",
+      "url": "https://cdn.ravensburger.de/db/applications/Duell-der-Superquizzer.gme"
+    },
+    {
+      "id": "6",
+      "version": "20100408",
+      "title": "Englisch Detektive",
+      "file_name": "Englisch-Detektive",
+      "isbn": "",
+      "ean": "",
+      "article": "6",
+      "url": "https://cdn.ravensburger.de/db/applications/Englisch-Detektive.gme"
+    },
+    {
+      "id": "54",
+      "version": "20170104",
+      "title": "Erste Buchstaben",
+      "file_name": "Erste Buchstaben",
+      "isbn": "",
+      "ean": "",
+      "article": "54",
+      "url": "https://cdn.ravensburger.de/db/applications/Erste%20Buchstaben.gme"
+    },
+    {
+      "id": "33",
+      "version": "20150819",
+      "title": "Erste Zahlen",
+      "file_name": "Erste Zahlen",
+      "isbn": "",
+      "ean": "",
+      "article": "33",
+      "url": "https://cdn.ravensburger.de/db/applications/Erste%20Zahlen.gme"
+    },
+    {
+      "id": "123",
+      "version": "20180612",
+      "title": "Erstes Englisch",
+      "file_name": "Erstes_Englisch",
+      "isbn": "",
+      "ean": "",
+      "article": "123",
+      "url": "https://cdn.ravensburger.de/db/applications/Erstes_Englisch.gme"
+    },
+    {
+      "id": "34",
+      "version": "20150114",
+      "title": "Expedition Wissen Aegypten",
+      "file_name": "Expedition Wissen - Aegypten",
+      "isbn": "",
+      "ean": "",
+      "article": "34",
+      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Aegypten.gme"
+    },
+    {
+      "id": "42",
+      "version": "20141020",
+      "title": "Expedition Wissen Dinosaurier",
+      "file_name": "Expedition Wissen - Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "42",
+      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Dinosaurier.gme"
+    },
+    {
+      "id": "58",
+      "version": "20141021",
+      "title": "Expedition Wissen Musik",
+      "file_name": "Expedition Wissen - Musik",
+      "isbn": "",
+      "ean": "",
+      "article": "58",
+      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Musik.gme"
+    },
+    {
+      "id": "87",
+      "version": "20161219",
+      "title": "Expedition Wissen Weltraum",
+      "file_name": "Expedition Wissen - Weltraum",
+      "isbn": "",
+      "ean": "",
+      "article": "87",
+      "url": "https://cdn.ravensburger.de/db/applications/Expedition%20Wissen%20-%20Weltraum.gme"
+    },
+    {
+      "id": "148",
+      "version": "20190225",
+      "title": "Fahrzeuge in der Stadt",
+      "file_name": "Fahrzeuge_in_der_Stadt",
+      "isbn": "",
+      "ean": "",
+      "article": "148",
+      "url": "https://cdn.ravensburger.de/db/applications/Fahrzeuge_in_der_Stadt.gme"
+    },
+    {
+      "id": "200",
+      "version": "20220429",
+      "title": "Fahrzeuge in der Stadt RL",
+      "file_name": "Fahrzeuge_in_der_Stadt_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "200",
+      "url": "https://cdn.ravensburger.de/db/applications/Fahrzeuge_in_der_Stadt_RL.gme"
+    },
+    {
+      "id": "344",
+      "version": "20260713",
+      "title": "Faszinierende Fahrzeuge",
+      "file_name": "Faszinierende_Fahrzeuge",
+      "isbn": "",
+      "ean": "",
+      "article": "344",
+      "url": "https://cdn.ravensburger.de/db/applications/Faszinierende_Fahrzeuge.gme"
+    },
+    {
+      "id": "205",
+      "version": "20220427",
+      "title": "Frozen Buch RL",
+      "file_name": "Frozen Buch_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "205",
+      "url": "https://cdn.ravensburger.de/db/applications/Frozen%20Buch_RL.gme"
+    },
+    {
+      "id": "8",
+      "version": "20100901",
+      "title": "Geheimnis der Zahleninsel",
+      "file_name": "Geheimnis der Zahleninsel",
+      "isbn": "",
+      "ean": "",
+      "article": "8",
+      "url": "https://cdn.ravensburger.de/db/applications/Geheimnis%20der%20Zahleninsel.gme"
+    },
+    {
+      "id": "11",
+      "version": "20120516",
+      "title": "Globus puzzleball",
+      "file_name": "Globus puzzleball",
+      "isbn": "",
+      "ean": "",
+      "article": "11",
+      "url": "https://cdn.ravensburger.de/db/applications/Globus%20puzzleball.gme"
+    },
+    {
+      "id": "38",
+      "version": "20141021",
+      "title": "Grundschulwoerterbuch Englisch",
+      "file_name": "Grundschulwoerterbuch Englisch",
+      "isbn": "",
+      "ean": "",
+      "article": "38",
+      "url": "https://cdn.ravensburger.de/db/applications/Grundschulwoerterbuch%20Englisch.gme"
+    },
+    {
+      "id": "277",
+      "version": "20230512",
+      "title": "Grundschulwoerterbuch Englisch RL",
+      "file_name": "Grundschulwoerterbuch_Englisch_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "277",
+      "url": "https://cdn.ravensburger.de/db/applications/Grundschulwoerterbuch_Englisch_RL.gme"
+    },
+    {
+      "id": "170",
+      "version": "20210219",
+      "title": "Heute gehen wir einkaufen",
+      "file_name": "Heute_gehen_wir_einkaufen",
+      "isbn": "",
+      "ean": "",
+      "article": "170",
+      "url": "https://cdn.ravensburger.de/db/applications/Heute_gehen_wir_einkaufen.gme"
+    },
+    {
+      "id": "201",
+      "version": "20220507",
+      "title": "Heute gehen wir einkaufen RL",
+      "file_name": "Heute_gehen_wir_einkaufen_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "201",
+      "url": "https://cdn.ravensburger.de/db/applications/Heute_gehen_wir_einkaufen_RL.gme"
+    },
+    {
+      "id": "319",
+      "version": "20260617",
+      "title": "Iggy Igel und die Sache mit der Freundschaft",
+      "file_name": "Iggy_Igel_und_die_Sache_mit_der_Freundschaft",
+      "isbn": "",
+      "ean": "",
+      "article": "319",
+      "url": "https://cdn.ravensburger.de/db/applications/Iggy_Igel_und_die_Sache_mit_der_Freundschaft.gme"
+    },
+    {
+      "id": "26",
+      "version": "20141016",
+      "title": "In Deutschland unterwegs",
+      "file_name": "In Deutschland unterwegs",
+      "isbn": "",
+      "ean": "",
+      "article": "26",
+      "url": "https://cdn.ravensburger.de/db/applications/In%20Deutschland%20unterwegs.gme"
+    },
+    {
+      "id": "307",
+      "version": "20250519",
+      "title": "Kira Katze und die Sache mit dem Streit",
+      "file_name": "Kira_Katze_und_die_Sache_mit_dem_Streit",
+      "isbn": "",
+      "ean": "",
+      "article": "307",
+      "url": "https://cdn.ravensburger.de/db/applications/Kira_Katze_und_die_Sache_mit_dem_Streit.gme"
+    },
+    {
+      "id": "191",
+      "version": "20220602",
+      "title": "Kunterbuntes Tanz Theater",
+      "file_name": "Kunterbuntes_Tanz-Theater",
+      "isbn": "",
+      "ean": "",
+      "article": "191",
+      "url": "https://cdn.ravensburger.de/db/applications/Kunterbuntes_Tanz-Theater.gme"
+    },
+    {
+      "id": "278",
+      "version": "20240306",
+      "title": "Lenny Lamm und die Sache mit der Wut",
+      "file_name": "Lenny_Lamm_und_die_Sache_mit_der_Wut",
+      "isbn": "",
+      "ean": "",
+      "article": "278",
+      "url": "https://cdn.ravensburger.de/db/applications/Lenny_Lamm_und_die_Sache_mit_der_Wut.gme"
+    },
+    {
+      "id": "110",
+      "version": "20180130",
+      "title": "Lern mit mir Das kleine 1x1",
+      "file_name": "Lern_mit_mir-Das_kleine_1x1",
+      "isbn": "",
+      "ean": "",
+      "article": "110",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir-Das_kleine_1x1.gme"
+    },
+    {
+      "id": "76",
+      "version": "20150820",
+      "title": "Lern mit mir Deutsch Klasse 1",
+      "file_name": "Lern mit mir - Deutsch - Klasse 1",
+      "isbn": "",
+      "ean": "",
+      "article": "76",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Deutsch%20-%20Klasse%201.gme"
+    },
+    {
+      "id": "272",
+      "version": "20230504",
+      "title": "Lern mit mir Deutsch Klasse 1 RL",
+      "file_name": "Lern_mit_mir_Deutsch_Klasse_1_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "272",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir_Deutsch_Klasse_1_RL.gme"
+    },
+    {
+      "id": "90",
+      "version": "20160127",
+      "title": "Lern mit mir Deutsch Klasse 2",
+      "file_name": "Lern mit mir - Deutsch - Klasse 2",
+      "isbn": "",
+      "ean": "",
+      "article": "90",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Deutsch%20-%20Klasse%202.gme"
+    },
+    {
+      "id": "161",
+      "version": "20210310",
+      "title": "Lern mit mir Deutschland",
+      "file_name": "Lern_mit_mir_Deutschland",
+      "isbn": "",
+      "ean": "",
+      "article": "161",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir_Deutschland.gme"
+    },
+    {
+      "id": "71",
+      "version": "20150610",
+      "title": "Lern mit mir Mathe Klasse 1",
+      "file_name": "Lern mit mir - Mathe - Klasse 1",
+      "isbn": "",
+      "ean": "",
+      "article": "71",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Mathe%20-%20Klasse%201.gme"
+    },
+    {
+      "id": "271",
+      "version": "20150610",
+      "title": "Lern mit mir Mathe Klasse 1 RL",
+      "file_name": "Lern_mit_mir_Mathe_Klasse_1_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "271",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern_mit_mir_Mathe_Klasse_1_RL.gme"
+    },
+    {
+      "id": "95",
+      "version": "20170921",
+      "title": "Lern mit mir Mathe Klasse 2",
+      "file_name": "Lern mit mir - Mathe - Klasse 2",
+      "isbn": "",
+      "ean": "",
+      "article": "95",
+      "url": "https://cdn.ravensburger.de/db/applications/Lern%20mit%20mir%20-%20Mathe%20-%20Klasse%202.gme"
+    },
+    {
+      "id": "166",
+      "version": "20220913",
+      "title": "Leselauschabenteuer Dino Stadt",
+      "file_name": "Leselauschabenteuer_Dino-Stadt",
+      "isbn": "",
+      "ean": "",
+      "article": "166",
+      "url": "https://cdn.ravensburger.de/db/applications/Leselauschabenteuer_Dino-Stadt.gme"
+    },
+    {
+      "id": "151",
+      "version": "20221209",
+      "title": "Leselauschabenteuer Tiefsee",
+      "file_name": "Leselauschabenteuer_Tiefsee",
+      "isbn": "",
+      "ean": "",
+      "article": "151",
+      "url": "https://cdn.ravensburger.de/db/applications/Leselauschabenteuer_Tiefsee.gme"
+    },
+    {
+      "id": "136",
+      "version": "20221020",
+      "title": "Leselauschabenteuer Zauberwald",
+      "file_name": "Leselauschabenteuer_Zauberwald",
+      "isbn": "",
+      "ean": "",
+      "article": "136",
+      "url": "https://cdn.ravensburger.de/db/applications/Leselauschabenteuer_Zauberwald.gme"
+    },
+    {
+      "id": "32",
+      "version": "20141127",
+      "title": "Leserabe Drache",
+      "file_name": "Leserabe Drache",
+      "isbn": "",
+      "ean": "",
+      "article": "32",
+      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Drache.gme"
+    },
+    {
+      "id": "52",
+      "version": "20141020",
+      "title": "Leserabe Feen",
+      "file_name": "Leserabe Feen",
+      "isbn": "",
+      "ean": "",
+      "article": "52",
+      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Feen.gme"
+    },
+    {
+      "id": "29",
+      "version": "20141017",
+      "title": "Leserabe Fussball",
+      "file_name": "Leserabe Fussball",
+      "isbn": "",
+      "ean": "",
+      "article": "29",
+      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Fussball.gme"
+    },
+    {
+      "id": "74",
+      "version": "20150714",
+      "title": "Leserabe Piraten",
+      "file_name": "Leserabe Piraten",
+      "isbn": "",
+      "ean": "",
+      "article": "74",
+      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Piraten.gme"
+    },
+    {
+      "id": "21",
+      "version": "20150428",
+      "title": "Leserabe Pony",
+      "file_name": "Leserabe Pony",
+      "isbn": "",
+      "ean": "",
+      "article": "21",
+      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Pony.gme"
+    },
+    {
+      "id": "23",
+      "version": "20141016",
+      "title": "Leserabe Vampir",
+      "file_name": "Leserabe Vampir",
+      "isbn": "",
+      "ean": "",
+      "article": "23",
+      "url": "https://cdn.ravensburger.de/db/applications/Leserabe%20Vampir.gme"
+    },
+    {
+      "id": "297",
+      "version": "20240416",
+      "title": "Liedertafel",
+      "file_name": "Liedertafel",
+      "isbn": "",
+      "ean": "",
+      "article": "297",
+      "url": "https://cdn.ravensburger.de/db/applications/Liedertafel.gme"
+    },
+    {
+      "id": "189",
+      "version": "20210225",
+      "title": "Logisches Denken",
+      "file_name": "Logisches Denken",
+      "isbn": "",
+      "ean": "",
+      "article": "189",
+      "url": "https://cdn.ravensburger.de/db/applications/Logisches%20Denken.gme"
+    },
+    {
+      "id": "266",
+      "version": "20241017",
+      "title": "LSW Buchstaben",
+      "file_name": "LSW_Buchstaben",
+      "isbn": "",
+      "ean": "",
+      "article": "266",
+      "url": "https://cdn.ravensburger.de/db/applications/LSW_Buchstaben.gme"
+    },
+    {
+      "id": "283",
+      "version": "20240409",
+      "title": "LSW Englisch",
+      "file_name": "LSW_Englisch",
+      "isbn": "",
+      "ean": "",
+      "article": "283",
+      "url": "https://cdn.ravensburger.de/db/applications/LSW_Englisch.gme"
+    },
+    {
+      "id": "259",
+      "version": "20230424",
+      "title": "LSW Konzentration und Wahrnehmung",
+      "file_name": "LSW_Konzentration_und_Wahrnehmung",
+      "isbn": "",
+      "ean": "",
+      "article": "259",
+      "url": "https://cdn.ravensburger.de/db/applications/LSW_Konzentration_und_Wahrnehmung.gme"
+    },
+    {
+      "id": "292",
+      "version": "20240515",
+      "title": "LSW Logisches Denken",
+      "file_name": "LSW_LogischesDenken",
+      "isbn": "",
+      "ean": "",
+      "article": "292",
+      "url": "https://cdn.ravensburger.de/db/applications/LSW_LogischesDenken.gme"
+    },
+    {
+      "id": "287",
+      "version": "20240312",
+      "title": "LSW Uhr und Zeit",
+      "file_name": "LSW_Uhr_und_Zeit",
+      "isbn": "",
+      "ean": "",
+      "article": "287",
       "url": "https://cdn.ravensburger.de/db/applications/LSW_Uhr_und_Zeit.gme"
     },
     {
-      "title": "Uhr und Zeit",
+      "id": "250",
+      "version": "20230224",
+      "title": "LSW Zahlen und Mengen",
+      "file_name": "LSW_Zahlen_und_Mengen",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "250",
+      "url": "https://cdn.ravensburger.de/db/applications/LSW_Zahlen_und_Mengen.gme"
+    },
+    {
+      "id": "7",
+      "version": "20110217",
+      "title": "Magors Lesezauber",
+      "file_name": "Magors Lesezauber",
+      "isbn": "",
+      "ean": "",
+      "article": "7",
+      "url": "https://cdn.ravensburger.de/db/applications/Magors%20Lesezauber.gme"
+    },
+    {
+      "id": "304",
+      "version": "20250430",
+      "title": "Mein erstes Bildwoerterbuch Deutsch Englisch",
+      "file_name": "Mein_erstes_Bildwoerterbuch_DeutschEnglisch",
+      "isbn": "",
+      "ean": "",
+      "article": "304",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_erstes_Bildwoerterbuch_DeutschEnglisch.gme"
+    },
+    {
+      "id": "30",
+      "version": "20150708",
+      "title": "Mein grosses Bilderlexikon",
+      "file_name": "Mein grosses Bilderlexikon",
+      "isbn": "",
+      "ean": "",
+      "article": "30",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein%20grosses%20Bilderlexikon.gme"
+    },
+    {
+      "id": "193",
+      "version": "20210527",
+      "title": "Mein großer Adventskalender",
+      "file_name": "Mein großer Adventskalender",
+      "isbn": "",
+      "ean": "",
+      "article": "193",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein%20gro%C3%9Fer%20Adventskalender.gme"
+    },
+    {
+      "id": "209",
+      "version": "20220415",
+      "title": "Mein großer Adventskalender RL",
+      "file_name": "Mein_großer_Adventskalender_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "209",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_gro%C3%9Fer_Adventskalender_RL.gme"
+    },
+    {
+      "id": "109",
+      "version": "20170826",
+      "title": "Mein interaktiver Junior Globus",
+      "file_name": "Mein_interaktiver_Junior_Globus",
+      "isbn": "",
+      "ean": "",
+      "article": "109",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_interaktiver_Junior_Globus.gme"
+    },
+    {
+      "id": "217",
+      "version": "20220829",
+      "title": "Mein interaktiver Junior Globus RL",
+      "file_name": "Mein_interaktiver_Junior_Globus_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "217",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_interaktiver_Junior_Globus_RL.gme"
+    },
+    {
+      "id": "316",
+      "version": "20260408",
+      "title": "Mein Lieder Spiel",
+      "file_name": "Mein_Lieder-Spiel",
+      "isbn": "",
+      "ean": "",
+      "article": "316",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Lieder-Spiel.gme"
+    },
+    {
+      "id": "196",
+      "version": "20210129",
+      "title": "Mein Wetter",
+      "file_name": "Mein_Wetter",
+      "isbn": "",
+      "ean": "",
+      "article": "196",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Wetter.gme"
+    },
+    {
+      "id": "202",
+      "version": "20220621",
+      "title": "Mein Wetter RL",
+      "file_name": "Mein_Wetter_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "202",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Wetter_RL.gme"
+    },
+    {
+      "id": "289",
+      "version": "20240411",
+      "title": "Mein Wimmelbuch",
+      "file_name": "Mein_Wimmelbuch",
+      "isbn": "",
+      "ean": "",
+      "article": "289",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Wimmelbuch.gme"
+    },
+    {
+      "id": "261",
+      "version": "20230518",
+      "title": "Mein Woerter Bilderbuch Baustelle",
+      "file_name": "Mein_Woerter_Bilderbuch_Baustelle",
+      "isbn": "",
+      "ean": "",
+      "article": "261",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Baustelle.gme"
+    },
+    {
+      "id": "223",
+      "version": "20211209",
+      "title": "Mein Woerter Bilderbuch Kindergarten RL",
+      "file_name": "Mein_Woerter_Bilderbuch_Kindergarten_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "223",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Kindergarten_RL.gme"
+    },
+    {
+      "id": "222",
+      "version": "20220721",
+      "title": "Mein Woerter Bilderbuch Tiere RL",
+      "file_name": "Mein_Woerter_Bilderbuch_Tiere_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "222",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Tiere_RL.gme"
+    },
+    {
+      "id": "101",
+      "version": "20251127",
+      "title": "Mein Woerter Bilderbuch Unser Zuhause",
+      "file_name": "Mein Woerter-Bilderbuch Unser Zuhause",
+      "isbn": "",
+      "ean": "",
+      "article": "101",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein%20Woerter-Bilderbuch%20Unser%20Zuhause.gme"
+    },
+    {
+      "id": "224",
+      "version": "20251127",
+      "title": "Mein Woerter Bilderbuch Unser Zuhause RL",
+      "file_name": "Mein_Woerter_Bilderbuch_Unser_Zuhause_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "224",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Unser_Zuhause_RL.gme"
+    },
+    {
+      "id": "225",
+      "version": "20220524",
+      "title": "Mein Woerter Bilderbuch Unterwegs RL",
+      "file_name": "Mein_Woerter_Bilderbuch_Unterwegs_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "225",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_Unterwegs_RL.gme"
+    },
+    {
+      "id": "226",
+      "version": "20251203",
+      "title": "Mein Woerter Bilderbuch XXL RL",
+      "file_name": "Mein_Woerter_Bilderbuch_XXL_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "226",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerter_Bilderbuch_XXL_RL.gme"
+    },
+    {
+      "id": "203",
+      "version": "20251127",
+      "title": "Mein Woerterbilderbuch XXL",
+      "file_name": "Mein_Woerterbilderbuch_XXL",
+      "isbn": "",
+      "ean": "",
+      "article": "203",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Woerterbilderbuch_XXL.gme"
+    },
+    {
+      "id": "168",
+      "version": "20200706",
+      "title": "Mein Wörter Bilderbuch Kindergarten",
+      "file_name": "Mein_Wörter_Bilderbuch_Kindergarten",
+      "isbn": "",
+      "ean": "",
+      "article": "168",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_W%C3%B6rter_Bilderbuch_Kindergarten.gme"
+    },
+    {
+      "id": "149",
+      "version": "20210105",
+      "title": "Mein Wörter Bilderbuch Tiere",
+      "file_name": "Mein_Wörter_Bilderbuch_Tiere",
+      "isbn": "",
+      "ean": "",
+      "article": "149",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_W%C3%B6rter_Bilderbuch_Tiere.gme"
+    },
+    {
+      "id": "119",
+      "version": "20171214",
+      "title": "Mein Wörter Bilderbuch Unterwegs",
+      "file_name": "Mein Wörter-Bilderbuch Unterwegs",
+      "isbn": "",
+      "ean": "",
+      "article": "119",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein%20W%C3%B6rter-Bilderbuch%20Unterwegs.gme"
+    },
+    {
+      "id": "282",
+      "version": "20250925",
+      "title": "Mein Zuhause",
+      "file_name": "Mein_Zuhause",
+      "isbn": "",
+      "ean": "",
+      "article": "282",
+      "url": "https://cdn.ravensburger.de/db/applications/Mein_Zuhause.gme"
+    },
+    {
+      "id": "256",
+      "version": "20250821",
+      "title": "Meine Farben und Formen",
+      "file_name": "Meine_Farben_und_Formen",
+      "isbn": "",
+      "ean": "",
+      "article": "256",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_Farben_und_Formen.gme"
+    },
+    {
+      "id": "210",
+      "version": "20251111",
+      "title": "Meine schoensten Englischen Kinderlieder",
+      "file_name": "Meine_schoensten_Englischen_Kinderlieder",
+      "isbn": "",
+      "ean": "",
+      "article": "210",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Englischen_Kinderlieder.gme"
+    },
+    {
+      "id": "240",
+      "version": "20251111",
+      "title": "Meine schoensten Englischen Kinderlieder RL",
+      "file_name": "Meine_schoensten_Englischen_Kinderlieder_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "240",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Englischen_Kinderlieder_RL.gme"
+    },
+    {
+      "id": "73",
+      "version": "20251127",
+      "title": "Meine schoensten Kinderlieder",
+      "file_name": "Meine schoensten Kinderlieder",
+      "isbn": "",
+      "ean": "",
+      "article": "73",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine%20schoensten%20Kinderlieder.gme"
+    },
+    {
+      "id": "237",
+      "version": "20251125",
+      "title": "Meine schoensten Kinderlieder RL",
+      "file_name": "Meine_schoensten_Kinderlieder_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "237",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Kinderlieder_RL.gme"
+    },
+    {
+      "id": "145",
+      "version": "20221214",
+      "title": "Meine schoensten Lieder fuer unterwegs",
+      "file_name": "Meine_schoensten_Lieder_fuer_unterwegs",
+      "isbn": "",
+      "ean": "",
+      "article": "145",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Lieder_fuer_unterwegs.gme"
+    },
+    {
+      "id": "239",
+      "version": "20220729",
+      "title": "Meine schoensten Lieder fuer unterwegs RL",
+      "file_name": "Meine_schoensten_Lieder_fuer_unterwegs_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "239",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Lieder_fuer_unterwegs_RL.gme"
+    },
+    {
+      "id": "163",
+      "version": "20190823",
+      "title": "Meine schoensten Maerchen",
+      "file_name": "Meine_schoensten_Maerchen",
+      "isbn": "",
+      "ean": "",
+      "article": "163",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Maerchen.gme"
+    },
+    {
+      "id": "244",
+      "version": "20220627",
+      "title": "Meine schoensten Maerchen RL",
+      "file_name": "Meine_schoensten_Maerchen_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "244",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Maerchen_RL.gme"
+    },
+    {
+      "id": "238",
+      "version": "20220713",
+      "title": "Meine schoensten Weihnachtslieder RL",
+      "file_name": "Meine_schoensten_Weihnachtslieder_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "238",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Weihnachtslieder_RL.gme"
+    },
+    {
+      "id": "208",
+      "version": "20210928",
+      "title": "Meine schoensten Weihnachtsmaerchen",
+      "file_name": "Meine_schoensten_Weihnachtsmaerchen",
+      "isbn": "",
+      "ean": "",
+      "article": "208",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Weihnachtsmaerchen.gme"
+    },
+    {
+      "id": "245",
+      "version": "20220802",
+      "title": "Meine schoensten Weihnachtsmaerchen RL",
+      "file_name": "Meine_schoensten_Weihnachtsmaerchen_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "245",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine_schoensten_Weihnachtsmaerchen_RL.gme"
+    },
+    {
+      "id": "111",
+      "version": "20180502",
+      "title": "Meine schönsten Weihnachtslieder",
+      "file_name": "Meine schönsten Weihnachtslieder",
+      "isbn": "",
+      "ean": "",
+      "article": "111",
+      "url": "https://cdn.ravensburger.de/db/applications/Meine%20sch%C3%B6nsten%20Weihnachtslieder.gme"
+    },
+    {
+      "id": "97",
+      "version": "20170206",
+      "title": "Merken und Konzentrieren",
+      "file_name": "Merken und Konzentrieren",
+      "isbn": "",
+      "ean": "",
+      "article": "97",
+      "url": "https://cdn.ravensburger.de/db/applications/Merken%20und%20Konzentrieren.gme"
+    },
+    {
+      "id": "92",
+      "version": "20170629",
+      "title": "mini Spielwelt Feuerwehr Gefahrguteinsatz",
+      "file_name": "mini Spielwelt Feuerwehr Gefahrguteinsatz",
+      "isbn": "",
+      "ean": "",
+      "article": "92",
+      "url": "https://cdn.ravensburger.de/db/applications/mini%20Spielwelt%20Feuerwehr%20Gefahrguteinsatz.gme"
+    },
+    {
+      "id": "91",
+      "version": "20180122",
+      "title": "mini Spielwelt Polizei SEK Einsatz",
+      "file_name": "mini Spielwelt Polizei SEK-Einsatz",
+      "isbn": "",
+      "ean": "",
+      "article": "91",
+      "url": "https://cdn.ravensburger.de/db/applications/mini%20Spielwelt%20Polizei%20SEK-Einsatz.gme"
+    },
+    {
+      "id": "91",
+      "version": "20180125",
+      "title": "mini Spielwelt Polizei Verkehrspolizei",
+      "file_name": "mini_Spielwelt_Polizei_Verkehrspolizei",
+      "isbn": "",
+      "ean": "",
+      "article": "91",
+      "url": "https://cdn.ravensburger.de/db/applications/mini_Spielwelt_Polizei_Verkehrspolizei.gme"
+    },
+    {
+      "id": "27",
+      "version": "20141017",
+      "title": "Mission im Lesedschungel",
+      "file_name": "Mission im Lesedschungel",
+      "isbn": "",
+      "ean": "",
+      "article": "27",
+      "url": "https://cdn.ravensburger.de/db/applications/Mission%20im%20Lesedschungel.gme"
+    },
+    {
+      "id": "167",
+      "version": "20220606",
+      "title": "Mitmach Abenteuer",
+      "file_name": "Mitmach-Abenteuer",
+      "isbn": "",
+      "ean": "",
+      "article": "167",
+      "url": "https://cdn.ravensburger.de/db/applications/Mitmach-Abenteuer.gme"
+    },
+    {
+      "id": "48",
+      "version": "20141021",
+      "title": "Monsterstarke Musikschule",
+      "file_name": "Monsterstarke Musikschule",
+      "isbn": "",
+      "ean": "",
+      "article": "48",
+      "url": "https://cdn.ravensburger.de/db/applications/Monsterstarke%20Musikschule.gme"
+    },
+    {
+      "id": "258",
+      "version": "20221221",
+      "title": "Musik Spass",
+      "file_name": "Musik_Spass",
+      "isbn": "",
+      "ean": "",
+      "article": "258",
+      "url": "https://cdn.ravensburger.de/db/applications/Musik_Spass.gme"
+    },
+    {
+      "id": "300",
+      "version": "20241016",
+      "title": "PAW Patrol Rettungseinsatz",
+      "file_name": "PAW_Patrol_Rettungseinsatz",
+      "isbn": "",
+      "ean": "",
+      "article": "300",
+      "url": "https://cdn.ravensburger.de/db/applications/PAW_Patrol_Rettungseinsatz.gme"
+    },
+    {
+      "id": "113",
+      "version": "20170829",
+      "title": "Pocket Wissen Baustellenfahrzeuge",
+      "file_name": "Pocket Wissen - Baustellenfahrzeuge",
+      "isbn": "",
+      "ean": "",
+      "article": "113",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Baustellenfahrzeuge.gme"
+    },
+    {
+      "id": "114",
+      "version": "20220525",
+      "title": "Pocket Wissen Dinosaurier",
+      "file_name": "Pocket Wissen - Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "114",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Dinosaurier.gme"
+    },
+    {
+      "id": "115",
+      "version": "20170921",
+      "title": "Pocket Wissen Pferde und Ponys",
+      "file_name": "Pocket Wissen - Pferde und Ponys",
+      "isbn": "",
+      "ean": "",
+      "article": "115",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Pferde%20und%20Ponys.gme"
+    },
+    {
+      "id": "197",
+      "version": "20210224",
+      "title": "Pocket Wissen Tiere Im Garten",
+      "file_name": "PocketWissen_TiereImGarten",
+      "isbn": "",
+      "ean": "",
+      "article": "197",
+      "url": "https://cdn.ravensburger.de/db/applications/PocketWissen_TiereImGarten.gme"
+    },
+    {
+      "id": "116",
+      "version": "20200506",
+      "title": "Pocket Wissen Wale und Delfine",
+      "file_name": "Pocket Wissen - Wale und Delfine",
+      "isbn": "",
+      "ean": "",
+      "article": "116",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocket%20Wissen%20-%20Wale%20und%20Delfine.gme"
+    },
+    {
+      "id": "125",
+      "version": "20180518",
+      "title": "Pocketwissen Ballett",
+      "file_name": "Pocketwissen_Ballett",
+      "isbn": "",
+      "ean": "",
+      "article": "125",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Ballett.gme"
+    },
+    {
+      "id": "128",
+      "version": "20180817",
+      "title": "Pocketwissen Feuerwehr",
+      "file_name": "Pocketwissen_Feuerwehr",
+      "isbn": "",
+      "ean": "",
+      "article": "128",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Feuerwehr.gme"
+    },
+    {
+      "id": "152",
+      "version": "20190321",
+      "title": "Pocketwissen Koerper",
+      "file_name": "Pocketwissen_Koerper",
+      "isbn": "",
+      "ean": "",
+      "article": "152",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Koerper.gme"
+    },
+    {
+      "id": "177",
+      "version": "20200401",
+      "title": "Pocketwissen Tierkinder",
+      "file_name": "Pocketwissen_Tierkinder",
+      "isbn": "",
+      "ean": "",
+      "article": "177",
+      "url": "https://cdn.ravensburger.de/db/applications/Pocketwissen_Tierkinder.gme"
+    },
+    {
+      "id": "16",
+      "version": "20150305",
+      "title": "Puzzle Baustelle",
+      "file_name": "Puzzle Baustelle",
+      "isbn": "",
+      "ean": "",
+      "article": "16",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Baustelle.gme"
+    },
+    {
+      "id": "122",
+      "version": "20190306",
+      "title": "Puzzle Deutschland",
+      "file_name": "Puzzle_Deutschland",
+      "isbn": "",
+      "ean": "",
+      "article": "122",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Deutschland.gme"
+    },
+    {
+      "id": "51",
+      "version": "20151020",
+      "title": "Puzzle Einsatz",
+      "file_name": "Puzzle Einsatz",
+      "isbn": "",
+      "ean": "",
+      "article": "51",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Einsatz.gme"
+    },
+    {
+      "id": "192",
+      "version": "20201211",
+      "title": "Puzzle Entdecker Bauernhof",
+      "file_name": "Puzzle_Entdecker_Bauernhof",
+      "isbn": "",
+      "ean": "",
+      "article": "192",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Bauernhof.gme"
+    },
+    {
+      "id": "215",
+      "version": "20220829",
+      "title": "Puzzle Entdecker Bauernhof RL",
+      "file_name": "Puzzle_Entdecker_Bauernhof_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "215",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Bauernhof_RL.gme"
+    },
+    {
+      "id": "174",
+      "version": "20200227",
+      "title": "Puzzle Entdecker Baustelle",
+      "file_name": "Puzzle_Entdecker_Baustelle",
+      "isbn": "",
+      "ean": "",
+      "article": "174",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Baustelle.gme"
+    },
+    {
+      "id": "214",
+      "version": "20220825",
+      "title": "Puzzle Entdecker Baustelle RL",
+      "file_name": "Puzzle_Entdecker_Baustelle_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "214",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Baustelle_RL.gme"
+    },
+    {
+      "id": "173",
+      "version": "20221115",
+      "title": "Puzzle Entdecker Die Biene Maja",
+      "file_name": "Puzzle_Entdecker_Die_Biene_Maja",
+      "isbn": "",
+      "ean": "",
+      "article": "173",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Biene_Maja.gme"
+    },
+    {
+      "id": "234",
+      "version": "20221115",
+      "title": "Puzzle Entdecker Die Biene Maja RL",
+      "file_name": "Puzzle_Entdecker_Die_Biene_Maja_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "234",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Biene_Maja_RL.gme"
+    },
+    {
+      "id": "221",
+      "version": "20220120",
+      "title": "Puzzle Entdecker Die Eiskoenigin",
+      "file_name": "Puzzle_Entdecker_Die_Eiskoenigin",
+      "isbn": "",
+      "ean": "",
+      "article": "221",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Eiskoenigin.gme"
+    },
+    {
+      "id": "236",
+      "version": "20220510",
+      "title": "Puzzle Entdecker Die Eiskoenigin RL",
+      "file_name": "Puzzle_Entdecker_Die_Eiskoenigin_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "236",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Die_Eiskoenigin_RL.gme"
+    },
+    {
+      "id": "286",
+      "version": "20231215",
+      "title": "Puzzle Entdecker Dinosaurier",
+      "file_name": "Puzzle_Entdecker_Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "286",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Dinosaurier.gme"
+    },
+    {
+      "id": "179",
+      "version": "20200306",
+      "title": "Puzzle Entdecker Feuerwehrmann Sam",
+      "file_name": "Puzzle_Entdecker_Feuerwehrmann_Sam",
+      "isbn": "",
+      "ean": "",
+      "article": "179",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Feuerwehrmann_Sam.gme"
+    },
+    {
+      "id": "233",
+      "version": "20220829",
+      "title": "Puzzle Entdecker Feuerwehrmann Sam RL",
+      "file_name": "Puzzle_Entdecker_Feuerwehrmann_Sam_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "233",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Feuerwehrmann_Sam_RL.gme"
+    },
+    {
+      "id": "315",
+      "version": "20260114",
+      "title": "Puzzle Entdecker Gabbys Dollhouse",
+      "file_name": "Puzzle_Entdecker_Gabbys_Dollhouse",
+      "isbn": "",
+      "ean": "",
+      "article": "315",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Gabbys_Dollhouse.gme"
+    },
+    {
+      "id": "262",
+      "version": "20230129",
+      "title": "Puzzle Entdecker Muellabfuhr",
+      "file_name": "Puzzle_Entdecker_Muellabfuhr",
+      "isbn": "",
+      "ean": "",
+      "article": "262",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Muellabfuhr.gme"
+    },
+    {
+      "id": "195",
+      "version": "20220506",
+      "title": "Puzzle Entdecker Paw Patrol",
+      "file_name": "Puzzle_Entdecker_Paw_Patrol",
+      "isbn": "",
+      "ean": "",
+      "article": "195",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Paw_Patrol.gme"
+    },
+    {
+      "id": "232",
+      "version": "20220927",
+      "title": "Puzzle Entdecker Paw Patrol RL",
+      "file_name": "Puzzle_Entdecker_Paw_Patrol_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "232",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Paw_Patrol_RL.gme"
+    },
+    {
+      "id": "255",
+      "version": "20230112",
+      "title": "Puzzle Entdecker Peppa Pig",
+      "file_name": "Puzzle_Entdecker_PeppaPig",
+      "isbn": "",
+      "ean": "",
+      "article": "255",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_PeppaPig.gme"
+    },
+    {
+      "id": "213",
+      "version": "20231120",
+      "title": "Puzzle Entdecker Rettungseinsatz RL",
+      "file_name": "Puzzle_Entdecker_Rettungseinsatz_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "213",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Rettungseinsatz_RL.gme"
+    },
+    {
+      "id": "175",
+      "version": "20200228",
+      "title": "Puzzle Entdecker Zoo",
+      "file_name": "Puzzle_Entdecker_Zoo",
+      "isbn": "",
+      "ean": "",
+      "article": "175",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Zoo.gme"
+    },
+    {
+      "id": "235",
+      "version": "20220901",
+      "title": "Puzzle Entdecker Zoo RL",
+      "file_name": "Puzzle_Entdecker_Zoo_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "235",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle_Entdecker_Zoo_RL.gme"
+    },
+    {
+      "id": "35",
+      "version": "20141017",
+      "title": "Puzzle Im Zoo",
+      "file_name": "Puzzle Im Zoo",
+      "isbn": "",
+      "ean": "",
+      "article": "35",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Im%20Zoo.gme"
+    },
+    {
+      "id": "28",
+      "version": "20141017",
+      "title": "Puzzle Kinderarzt",
+      "file_name": "Puzzle Kinderarzt",
+      "isbn": "",
+      "ean": "",
+      "article": "28",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Kinderarzt.gme"
+    },
+    {
+      "id": "17",
+      "version": "20141016",
+      "title": "Puzzle Ponyhof",
+      "file_name": "Puzzle Ponyhof",
+      "isbn": "",
+      "ean": "",
+      "article": "17",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Ponyhof.gme"
+    },
+    {
+      "id": "15",
+      "version": "20110126",
+      "title": "Puzzle Ritterburg",
+      "file_name": "Puzzle Ritterburg",
+      "isbn": "",
+      "ean": "",
+      "article": "15",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzle%20Ritterburg.gme"
+    },
+    {
+      "id": "212",
+      "version": "20231117",
+      "title": "Puzzlefuerkleine Entdecker Rettungseinsatz",
+      "file_name": "PuzzlefuerkleineEntdecker_Rettungseinsatz",
+      "isbn": "",
+      "ean": "",
+      "article": "212",
+      "url": "https://cdn.ravensburger.de/db/applications/PuzzlefuerkleineEntdecker_Rettungseinsatz.gme"
+    },
+    {
+      "id": "180",
+      "version": "20200317",
+      "title": "Puzzlekarte",
+      "file_name": "Puzzlekarte",
+      "isbn": "",
+      "ean": "",
+      "article": "180",
+      "url": "https://cdn.ravensburger.de/db/applications/Puzzlekarte.gme"
+    },
+    {
+      "id": "72",
+      "version": "20141022",
+      "title": "Quer durch Europa",
+      "file_name": "Quer durch Europa",
+      "isbn": "",
+      "ean": "",
+      "article": "72",
+      "url": "https://cdn.ravensburger.de/db/applications/Quer%20durch%20Europa.gme"
+    },
+    {
+      "id": "254",
+      "version": "20230216",
+      "title": "Quiz Aegypten",
+      "file_name": "Quiz_Aegypten",
+      "isbn": "",
+      "ean": "",
+      "article": "254",
+      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Aegypten.gme"
+    },
+    {
+      "id": "251",
+      "version": "20230310",
+      "title": "Quiz Dinosaurier",
+      "file_name": "Quiz_Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "251",
+      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Dinosaurier.gme"
+    },
+    {
+      "id": "253",
+      "version": "20230216",
+      "title": "Quiz Naturgewalten",
+      "file_name": "Quiz_Naturgewalten",
+      "isbn": "",
+      "ean": "",
+      "article": "253",
+      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Naturgewalten.gme"
+    },
+    {
+      "id": "252",
+      "version": "20230215",
+      "title": "Quiz Roboter",
+      "file_name": "Quiz_Roboter",
+      "isbn": "",
+      "ean": "",
+      "article": "252",
+      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Roboter.gme"
+    },
+    {
+      "id": "285",
+      "version": "20240221",
+      "title": "Quiz Tierrekorde",
+      "file_name": "Quiz_Tierrekorde",
+      "isbn": "",
+      "ean": "",
+      "article": "285",
+      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Tierrekorde.gme"
+    },
+    {
+      "id": "284",
+      "version": "20240221",
+      "title": "Quiz Unter Wasser",
+      "file_name": "Quiz_UnterWasser",
+      "isbn": "",
+      "ean": "",
+      "article": "284",
+      "url": "https://cdn.ravensburger.de/db/applications/Quiz_UnterWasser.gme"
+    },
+    {
+      "id": "294",
+      "version": "20241203",
+      "title": "Quiz Weltraum",
+      "file_name": "Quiz_Weltraum",
+      "isbn": "",
+      "ean": "",
+      "article": "294",
+      "url": "https://cdn.ravensburger.de/db/applications/Quiz_Weltraum.gme"
+    },
+    {
+      "id": "126",
+      "version": "20190225",
+      "title": "Raetselspass auf dem Bauernhof",
+      "file_name": "Raetselspass_auf_dem_Bauernhof",
+      "isbn": "",
+      "ean": "",
+      "article": "126",
+      "url": "https://cdn.ravensburger.de/db/applications/Raetselspass_auf_dem_Bauernhof.gme"
+    },
+    {
+      "id": "199",
+      "version": "20240411",
+      "title": "Raetselspass auf dem Bauernhof RL",
+      "file_name": "Raetselspass_auf_dem_Bauernhof_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "199",
+      "url": "https://cdn.ravensburger.de/db/applications/Raetselspass_auf_dem_Bauernhof_RL.gme"
+    },
+    {
+      "id": "36",
+      "version": "20141017",
+      "title": "Ratespass auf Reisen",
+      "file_name": "Ratespass auf Reisen",
+      "isbn": "",
+      "ean": "",
+      "article": "36",
+      "url": "https://cdn.ravensburger.de/db/applications/Ratespass%20auf%20Reisen.gme"
+    },
+    {
+      "id": "112",
+      "version": "20220224",
+      "title": "Rechenspass mit Taschengeld",
+      "file_name": "Rechenspass mit Taschengeld",
+      "isbn": "",
+      "ean": "",
+      "article": "112",
+      "url": "https://cdn.ravensburger.de/db/applications/Rechenspass%20mit%20Taschengeld.gme"
+    },
+    {
+      "id": "10",
+      "version": "20100825",
+      "title": "Reise durch die Jahreszeiten",
+      "file_name": "Reise durch die Jahreszeiten",
+      "isbn": "",
+      "ean": "",
+      "article": "10",
+      "url": "https://cdn.ravensburger.de/db/applications/Reise%20durch%20die%20Jahreszeiten.gme"
+    },
+    {
+      "id": "14",
+      "version": "20110322",
+      "title": "Rekorde im Tierreich",
+      "file_name": "Rekorde im Tierreich",
+      "isbn": "",
+      "ean": "",
+      "article": "14",
+      "url": "https://cdn.ravensburger.de/db/applications/Rekorde%20im%20Tierreich.gme"
+    },
+    {
+      "id": "134",
+      "version": "20180926",
+      "title": "Rekorde im Tierreich Happy Meal Edition",
+      "file_name": "Rekorde_im_Tierreich-HappyMeal-Edition",
+      "isbn": "",
+      "ean": "",
+      "article": "134",
+      "url": "https://cdn.ravensburger.de/db/applications/Rekorde_im_Tierreich-HappyMeal-Edition.gme"
+    },
+    {
+      "id": "146",
+      "version": "20180907",
+      "title": "REWE Weihnachtssticker",
+      "file_name": "REWE Weihnachtssticker",
+      "isbn": "",
+      "ean": "",
+      "article": "146",
+      "url": "https://cdn.ravensburger.de/db/applications/REWE%20Weihnachtssticker.gme"
+    },
+    {
+      "id": "313",
+      "version": "20260722",
+      "title": "Rolf Zuckowskis Liederwelt",
+      "file_name": "Rolf_Zuckowskis_Liederwelt",
+      "isbn": "",
+      "ean": "",
+      "article": "313",
+      "url": "https://cdn.ravensburger.de/db/applications/Rolf_Zuckowskis_Liederwelt.gme"
+    },
+    {
+      "id": "86",
+      "version": "20230804",
+      "title": "Rund um die Uhr",
+      "file_name": "Rund um die Uhr",
+      "isbn": "",
+      "ean": "",
+      "article": "86",
+      "url": "https://cdn.ravensburger.de/db/applications/Rund%20um%20die%20Uhr.gme"
+    },
+    {
+      "id": "62",
+      "version": "20240620",
+      "title": "Schatzsuche in der Buchstabenburg",
+      "file_name": "Schatzsuche in der Buchstabenburg",
+      "isbn": "",
+      "ean": "",
+      "article": "62",
+      "url": "https://cdn.ravensburger.de/db/applications/Schatzsuche%20in%20der%20Buchstabenburg.gme"
+    },
+    {
+      "id": "211",
+      "version": "20240620",
+      "title": "Schatzsuche in der Buchstabenburg RL",
+      "file_name": "Schatzsuche in der Buchstabenburg_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "211",
+      "url": "https://cdn.ravensburger.de/db/applications/Schatzsuche%20in%20der%20Buchstabenburg_RL.gme"
+    },
+    {
+      "id": "970",
+      "version": "20180408",
+      "title": "Schnellstart Anleitung",
+      "file_name": "Schnellstart-Anleitung",
+      "isbn": "",
+      "ean": "",
+      "article": "970",
+      "url": "https://cdn.ravensburger.de/db/applications/Schnellstart-Anleitung.gme"
+    },
+    {
+      "id": "263",
+      "version": "20230728",
+      "title": "Sicher durch den Strassenverkehr",
+      "file_name": "Sicher_durch_den_Strassenverkehr",
+      "isbn": "",
+      "ean": "",
+      "article": "263",
+      "url": "https://cdn.ravensburger.de/db/applications/Sicher_durch_den_Strassenverkehr.gme"
+    },
+    {
+      "id": "298",
+      "version": "20241120",
+      "title": "SMART Drachenwald",
+      "file_name": "SMART_Drachenwald",
+      "isbn": "",
+      "ean": "",
+      "article": "298",
+      "url": "https://cdn.ravensburger.de/db/applications/SMART_Drachenwald.gme"
+    },
+    {
+      "id": "317",
+      "version": "20260821",
+      "title": "SMART Kronjuwelen",
+      "file_name": "SMART_Kronjuwelen",
+      "isbn": "",
+      "ean": "",
+      "article": "317",
+      "url": "https://cdn.ravensburger.de/db/applications/SMART_Kronjuwelen.gme"
+    },
+    {
+      "id": "303",
+      "version": "20250313",
+      "title": "SMART Tier Express",
+      "file_name": "SMART_Tier-Express",
+      "isbn": "",
+      "ean": "",
+      "article": "303",
+      "url": "https://cdn.ravensburger.de/db/applications/SMART_Tier-Express.gme"
+    },
+    {
+      "id": "182",
+      "version": "20200628",
+      "title": "Smarties",
+      "file_name": "Smarties",
+      "isbn": "",
+      "ean": "",
+      "article": "182",
+      "url": "https://cdn.ravensburger.de/db/applications/Smarties.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170110",
+      "title": "Spielfiguren Amerika",
+      "file_name": "Spielfiguren_Amerika",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Amerika.gme"
+    },
+    {
+      "id": "53",
+      "version": "20180201",
+      "title": "Spielfiguren Asien Australien",
+      "file_name": "Spielfiguren_AsienAustralien",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_AsienAustralien.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170114",
+      "title": "Spielfiguren Dinosaurier",
+      "file_name": "Spielfiguren_Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Dinosaurier.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170416",
+      "title": "Spielfiguren Pferde",
+      "file_name": "Spielfiguren_Pferde",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Pferde.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170517",
+      "title": "Spielfiguren Reiterhof",
+      "file_name": "Spielfiguren_Reiterhof",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Reiterhof.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170517",
+      "title": "Spielfiguren Zoo",
+      "file_name": "Spielfiguren_Zoo",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren_Zoo.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170517",
+      "title": "Spielfiguren1",
+      "file_name": "Spielfiguren1",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren1.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170517",
+      "title": "Spielfiguren2",
+      "file_name": "Spielfiguren2",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren2.gme"
+    },
+    {
+      "id": "53",
+      "version": "20170517",
+      "title": "Spielfiguren3",
+      "file_name": "Spielfiguren3",
+      "isbn": "",
+      "ean": "",
+      "article": "53",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielfiguren3.gme"
+    },
+    {
+      "id": "93",
+      "version": "20180713",
+      "title": "Spielwelt Autorennen",
+      "file_name": "Spielwelt Autorennen",
+      "isbn": "",
+      "ean": "",
+      "article": "93",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Autorennen.gme"
+    },
+    {
+      "id": "94",
+      "version": "20160825",
+      "title": "Spielwelt Einkaufszentrum",
+      "file_name": "Spielwelt Einkaufszentrum",
+      "isbn": "",
+      "ean": "",
+      "article": "94",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Einkaufszentrum.gme"
+    },
+    {
+      "id": "92",
+      "version": "20170908",
+      "title": "Spielwelt Feuerwehr",
+      "file_name": "Spielwelt Feuerwehr",
+      "isbn": "",
+      "ean": "",
+      "article": "92",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Feuerwehr.gme"
+    },
+    {
+      "id": "107",
+      "version": "20170830",
+      "title": "Spielwelt Krankenhaus",
+      "file_name": "Spielwelt Krankenhaus",
+      "isbn": "",
+      "ean": "",
+      "article": "107",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Krankenhaus.gme"
+    },
+    {
+      "id": "91",
+      "version": "20190115",
+      "title": "Spielwelt Polizei",
+      "file_name": "Spielwelt Polizei",
+      "isbn": "",
+      "ean": "",
+      "article": "91",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Polizei.gme"
+    },
+    {
+      "id": "106",
+      "version": "20210112",
+      "title": "Spielwelt Verkehrsschule",
+      "file_name": "Spielwelt Verkehrsschule",
+      "isbn": "",
+      "ean": "",
+      "article": "106",
+      "url": "https://cdn.ravensburger.de/db/applications/Spielwelt%20Verkehrsschule.gme"
+    },
+    {
+      "id": "291",
+      "version": "20240613",
+      "title": "Sprach Hoernchen",
+      "file_name": "Sprach_Hoernchen",
+      "isbn": "",
+      "ean": "",
+      "article": "291",
+      "url": "https://cdn.ravensburger.de/db/applications/Sprach_Hoernchen.gme"
+    },
+    {
+      "id": "118",
+      "version": "20170722",
+      "title": "Sprichst Du Englisch",
+      "file_name": "Sprichst_Du_Englisch",
+      "isbn": "",
+      "ean": "",
+      "article": "118",
+      "url": "https://cdn.ravensburger.de/db/applications/Sprichst_Du_Englisch.gme"
+    },
+    {
+      "id": "80",
+      "version": "20150722",
+      "title": "Star Wars Episode I VI",
+      "file_name": "Star Wars - Episode I-VI",
+      "isbn": "",
+      "ean": "",
+      "article": "80",
+      "url": "https://cdn.ravensburger.de/db/applications/Star%20Wars%20-%20Episode%20I-VI.gme"
+    },
+    {
+      "id": "102",
+      "version": "20160918",
+      "title": "Star Wars Episode VII",
+      "file_name": "Star Wars - Episode VII",
+      "isbn": "",
+      "ean": "",
+      "article": "102",
+      "url": "https://cdn.ravensburger.de/db/applications/Star%20Wars%20-%20Episode%20VII.gme"
+    },
+    {
+      "id": "117",
+      "version": "20170830",
+      "title": "Star Wars Weg der Jedi",
+      "file_name": "Star Wars - Weg der Jedi",
+      "isbn": "",
+      "ean": "",
+      "article": "117",
+      "url": "https://cdn.ravensburger.de/db/applications/Star%20Wars%20-%20Weg%20der%20Jedi.gme"
+    },
+    {
+      "id": "133",
+      "version": "20180408",
+      "title": "Stickerbogen Starterset",
+      "file_name": "Stickerbogen_Starterset",
+      "isbn": "",
+      "ean": "",
+      "article": "133",
+      "url": "https://cdn.ravensburger.de/db/applications/Stickerbogen_Starterset.gme"
+    },
+    {
+      "id": "248",
+      "version": "20250813",
+      "title": "Suchen und Entdecken Die Jahreszeiten",
+      "file_name": "Suchen_und_Entdecken_Die_Jahreszeiten",
+      "isbn": "",
+      "ean": "",
+      "article": "248",
+      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken_Die_Jahreszeiten.gme"
+    },
+    {
+      "id": "260",
+      "version": "20250826",
+      "title": "Suchen und Entdecken Fahrzeuge",
+      "file_name": "Suchen_und_Entdecken_Fahrzeuge",
+      "isbn": "",
+      "ean": "",
+      "article": "260",
+      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken_Fahrzeuge.gme"
+    },
+    {
+      "id": "273",
+      "version": "20250826",
+      "title": "Suchen und Entdecken Meine Tiere",
+      "file_name": "Suchen_und_Entdecken_Meine_Tiere",
+      "isbn": "",
+      "ean": "",
+      "article": "273",
+      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken_Meine_Tiere.gme"
+    },
+    {
+      "id": "219",
+      "version": "20250826",
+      "title": "Suchen und Entdecken Meine Welt",
+      "file_name": "Suchen_und_Entdecken-Meine_Welt",
+      "isbn": "",
+      "ean": "",
+      "article": "219",
+      "url": "https://cdn.ravensburger.de/db/applications/Suchen_und_Entdecken-Meine_Welt.gme"
+    },
+    {
+      "id": "218",
+      "version": "20230505",
+      "title": "Tief im Woerter Meer",
+      "file_name": "Tief_im_Woerter_Meer",
+      "isbn": "",
+      "ean": "",
+      "article": "218",
+      "url": "https://cdn.ravensburger.de/db/applications/Tief_im_Woerter_Meer.gme"
+    },
+    {
+      "id": "85",
+      "version": "20180124",
+      "title": "Tier Set Dinosaurier",
+      "file_name": "TierSet_Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "85",
+      "url": "https://cdn.ravensburger.de/db/applications/TierSet_Dinosaurier.gme"
+    },
+    {
+      "id": "82",
+      "version": "20150820",
+      "title": "Tier Set Falabella",
+      "file_name": "Tier-Set Falabella",
+      "isbn": "",
+      "ean": "",
+      "article": "82",
+      "url": "https://cdn.ravensburger.de/db/applications/Tier-Set%20Falabella.gme"
+    },
+    {
+      "id": "81",
+      "version": "20150820",
+      "title": "Tier Set Golden Retriever",
+      "file_name": "Tier-Set Golden Retriever",
+      "isbn": "",
+      "ean": "",
+      "article": "81",
+      "url": "https://cdn.ravensburger.de/db/applications/Tier-Set%20Golden%20Retriever.gme"
+    },
+    {
+      "id": "83",
+      "version": "20150820",
+      "title": "Tier Set Loewen",
+      "file_name": "Tier-Set Loewen",
+      "isbn": "",
+      "ean": "",
+      "article": "83",
+      "url": "https://cdn.ravensburger.de/db/applications/Tier-Set%20Loewen.gme"
+    },
+    {
+      "id": "84",
+      "version": "20150828",
+      "title": "Tier Set Tierarzt",
+      "file_name": "TierSet_Tierarzt",
+      "isbn": "",
+      "ean": "",
+      "article": "84",
+      "url": "https://cdn.ravensburger.de/db/applications/TierSet_Tierarzt.gme"
+    },
+    {
+      "id": "270",
+      "version": "20230726",
+      "title": "Tiere der Welt",
+      "file_name": "Tiere_der_Welt",
+      "isbn": "",
+      "ean": "",
+      "article": "270",
+      "url": "https://cdn.ravensburger.de/db/applications/Tiere_der_Welt.gme"
+    },
+    {
+      "id": "290",
+      "version": "20250731",
+      "title": "Tiergeraeusche",
+      "file_name": "Tiergeraeusche",
+      "isbn": "",
+      "ean": "",
+      "article": "290",
+      "url": "https://cdn.ravensburger.de/db/applications/Tiergeraeusche.gme"
+    },
+    {
+      "id": "172",
+      "version": "20200623",
+      "title": "Uhr und Zeit",
+      "file_name": "Uhr_und_Zeit",
+      "isbn": "",
+      "ean": "",
+      "article": "172",
       "url": "https://cdn.ravensburger.de/db/applications/Uhr_und_Zeit.gme"
     },
     {
-      "title": "Unser Wald",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Unser_Wald.gme"
-    },
-    {
+      "id": "198",
+      "version": "20250207",
       "title": "Unsere Reise um die Welt",
+      "file_name": "Unsere_Reise_um_die_Welt",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "198",
       "url": "https://cdn.ravensburger.de/db/applications/Unsere_Reise_um_die_Welt.gme"
     },
     {
+      "id": "181",
+      "version": "20200409",
       "title": "Unterwegs in der Natur",
+      "file_name": "Unterwegs_in_der_Natur",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "181",
       "url": "https://cdn.ravensburger.de/db/applications/Unterwegs_in_der_Natur.gme"
     },
     {
+      "id": "246",
+      "version": "20220812",
       "title": "Unterwegs in der Natur RL",
+      "file_name": "Unterwegs in der Natur_RL",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "246",
       "url": "https://cdn.ravensburger.de/db/applications/Unterwegs%20in%20der%20Natur_RL.gme"
     },
     {
+      "id": "79",
+      "version": "20160111",
       "title": "Vorschulwissen",
+      "file_name": "Vorschulwissen",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "79",
       "url": "https://cdn.ravensburger.de/db/applications/Vorschulwissen.gme"
     },
     {
+      "id": "299",
+      "version": "20240517",
       "title": "Weihnachtsbriefmarke2024",
+      "file_name": "Weihnachtsbriefmarke2024",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "299",
       "url": "https://cdn.ravensburger.de/db/applications/Weihnachtsbriefmarke2024.gme"
     },
     {
+      "id": "280",
+      "version": "20251120",
       "title": "Weltatlas",
+      "file_name": "Weltatlas",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "280",
       "url": "https://cdn.ravensburger.de/db/applications/Weltatlas.gme"
     },
     {
+      "id": "57",
+      "version": "20141105",
       "title": "Weltkarte",
+      "file_name": "Weltkarte",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "57",
       "url": "https://cdn.ravensburger.de/db/applications/Weltkarte.gme"
     },
     {
+      "id": "44",
+      "version": "20141017",
       "title": "Wettstreit im Hexenwald",
+      "file_name": "Wettstreit im Hexenwald",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "44",
       "url": "https://cdn.ravensburger.de/db/applications/Wettstreit%20im%20Hexenwald.gme"
     },
     {
+      "id": "13",
+      "version": "20141117",
       "title": "Wimmelbuch",
+      "file_name": "Wimmelbuch",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "13",
       "url": "https://cdn.ravensburger.de/db/applications/Wimmelbuch.gme"
     },
     {
+      "id": "249",
+      "version": "20220907",
       "title": "Wir entdecken die Dinosaurier RL",
+      "file_name": "Wir_entdecken_die_Dinosaurier_RL",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "249",
       "url": "https://cdn.ravensburger.de/db/applications/Wir_entdecken_die_Dinosaurier_RL.gme"
     },
     {
-      "title": "Wir entdecken die Musik",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Wir_entdecken_die_Musik.gme"
-    },
-    {
-      "title": "Wir entdecken Pferde und Ponys",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Wir_entdecken_Pferde_und_Ponys.gme"
-    },
-    {
-      "title": "Wir erkunden den Weltraum",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/WWW_Wir_erkunden_den_Weltraum.gme"
-    },
-    {
+      "id": "147",
+      "version": "20190823",
       "title": "Wir lernen die Uhr",
+      "file_name": "Wir_lernen_die_Uhr",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "147",
       "url": "https://cdn.ravensburger.de/db/applications/Wir_lernen_die_Uhr.gme"
     },
     {
+      "id": "216",
+      "version": "20220824",
       "title": "Wir lernen die Uhr RL",
+      "file_name": "Wir lernen die Uhr_RL",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "216",
       "url": "https://cdn.ravensburger.de/db/applications/Wir%20lernen%20die%20Uhr_RL.gme"
     },
     {
+      "id": "88",
+      "version": "20160219",
       "title": "Wir spielen Schule",
+      "file_name": "Wir spielen Schule",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "88",
       "url": "https://cdn.ravensburger.de/db/applications/Wir%20spielen%20Schule.gme"
     },
     {
+      "id": "247",
+      "version": "20240306",
       "title": "Wir spielen Schule RL",
+      "file_name": "Wir spielen Schule_RL",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "247",
       "url": "https://cdn.ravensburger.de/db/applications/Wir%20spielen%20Schule_RL.gme"
     },
     {
+      "id": "14999",
+      "version": "20190923",
       "title": "Wissen Manage",
+      "file_name": "WissenManage",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "14999",
       "url": "https://cdn.ravensburger.de/db/applications/WissenManage.gme"
     },
     {
+      "id": "68",
+      "version": "20190925",
       "title": "Wissen Quizzen Dinosaurier",
+      "file_name": "WissenQuizzenDinosaurier",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenDinosaurier.gme"
     },
     {
-      "title": "Wissen Quizzen FCBayern Muenchen",
+      "id": "68",
+      "version": "20190929",
+      "title": "Wissen Quizzen FC Bayern Muenchen",
+      "file_name": "WissenQuizzenFCBayernMuenchen",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenFCBayernMuenchen.gme"
     },
     {
+      "id": "68",
+      "version": "20190920",
       "title": "Wissen Quizzen Hunde",
+      "file_name": "WissenQuizzenHunde",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenHunde.gme"
     },
     {
+      "id": "68",
+      "version": "20190923",
       "title": "Wissen Quizzen Koerper",
+      "file_name": "WissenQuizzenKoerper",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenKoerper.gme"
     },
     {
+      "id": "68",
+      "version": "20201009",
       "title": "Wissen Quizzen Musik",
+      "file_name": "WissenQuizzenMusik",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenMusik.gme"
     },
     {
+      "id": "68",
+      "version": "20200217",
       "title": "Wissen Quizzen Naturwunder",
+      "file_name": "WissenQuizzenNaturwunder",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenNaturwunder.gme"
     },
     {
+      "id": "68",
+      "version": "20190920",
       "title": "Wissen Quizzen Pferde",
+      "file_name": "WissenQuizzenPferde",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenPferde.gme"
     },
     {
+      "id": "68",
+      "version": "20210113",
       "title": "Wissen Quizzen Retter Helfer",
+      "file_name": "WissenQuizzenRetterHelfer",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenRetterHelfer.gme"
     },
     {
+      "id": "68",
+      "version": "20210112",
       "title": "Wissen Quizzen Tierkinder",
+      "file_name": "WissenQuizzenTierkinder",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzenTierkinder.gme"
     },
     {
+      "id": "68",
+      "version": "20190920",
       "title": "Wissen Quizzen1",
+      "file_name": "WissenQuizzen1",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzen1.gme"
     },
     {
+      "id": "68",
+      "version": "20190920",
       "title": "Wissen Quizzen2",
+      "file_name": "WissenQuizzen2",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzen2.gme"
     },
     {
+      "id": "68",
+      "version": "20190920",
       "title": "Wissen Quizzen3",
+      "file_name": "WissenQuizzen3",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "68",
       "url": "https://cdn.ravensburger.de/db/applications/WissenQuizzen3.gme"
     },
     {
-      "title": "WWW Bauernhof",
+      "id": "228",
+      "version": "20220815",
+      "title": "WWW Alles ueber den Koerper",
+      "file_name": "WWW_Alles_ueber_den_Koerper",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "228",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Alles_ueber_den_Koerper.gme"
+    },
+    {
+      "id": "231",
+      "version": "20220524",
+      "title": "WWW Auf dem Bauernhof",
+      "file_name": "WWW_Auf_dem_Bauernhof",
+      "isbn": "",
+      "ean": "",
+      "article": "231",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Auf_dem_Bauernhof.gme"
+    },
+    {
+      "id": "1",
+      "version": "20111024",
+      "title": "WWW Bauernhof",
+      "file_name": "WWW Bauernhof",
+      "isbn": "",
+      "ean": "",
+      "article": "1",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Bauernhof.gme"
     },
     {
-      "title": "WWW Eisenbahn",
+      "id": "227",
+      "version": "20220609",
+      "title": "WWW Bei der Feuerwehr",
+      "file_name": "WWW_Bei_der_Feuerwehr",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "227",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Bei_der_Feuerwehr.gme"
+    },
+    {
+      "id": "204",
+      "version": "20210529",
+      "title": "WWW Dinosaurier",
+      "file_name": "WWW_Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "204",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Dinosaurier.gme"
+    },
+    {
+      "id": "75",
+      "version": "20160801",
+      "title": "WWW Eisenbahn",
+      "file_name": "WWW Eisenbahn",
+      "isbn": "",
+      "ean": "",
+      "article": "75",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Eisenbahn.gme"
     },
     {
+      "id": "12",
+      "version": "20111024",
       "title": "WWW Englisch",
+      "file_name": "WWW Englisch",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "12",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Englisch.gme"
     },
     {
+      "id": "65",
+      "version": "20161102",
       "title": "WWW Europa",
+      "file_name": "WWW Europa",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "65",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Europa.gme"
     },
     {
+      "id": "50",
+      "version": "20170413",
       "title": "WWW Fahrzeuge",
+      "file_name": "WWW Fahrzeuge",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "50",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Fahrzeuge.gme"
     },
     {
+      "id": "2",
+      "version": "20160411",
       "title": "WWW Feuerwehr",
+      "file_name": "WWW Feuerwehr",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "2",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Feuerwehr.gme"
     },
     {
+      "id": "3",
+      "version": "20141117",
       "title": "WWW Flughafen",
+      "file_name": "WWW Flughafen",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "3",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Flughafen.gme"
     },
     {
+      "id": "77",
+      "version": "20181129",
       "title": "WWW Jahreszeiten",
+      "file_name": "WWW Jahreszeiten",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "77",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Jahreszeiten.gme"
     },
     {
-      "title": "WWW Komm mit auf die Baustelle",
+      "id": "318",
+      "version": "20260123",
+      "title": "WWW junior Bagger",
+      "file_name": "WWW_junior_Bagger",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "318",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_junior_Bagger.gme"
+    },
+    {
+      "id": "312",
+      "version": "20251218",
+      "title": "WWW junior Dinosaurier",
+      "file_name": "WWW_junior_Dinosaurier",
+      "isbn": "",
+      "ean": "",
+      "article": "312",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_junior_Dinosaurier.gme"
+    },
+    {
+      "id": "67",
+      "version": "20141022",
+      "title": "WWW Komm mit auf die Baustelle",
+      "file_name": "WWW Komm mit auf die Baustelle",
+      "isbn": "",
+      "ean": "",
+      "article": "67",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Komm%20mit%20auf%20die%20Baustelle.gme"
     },
     {
-      "title": "WWW Musik",
+      "id": "194",
+      "version": "20250822",
+      "title": "WWW Lexikon",
+      "file_name": "WWW_Lexikon",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "194",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Lexikon.gme"
+    },
+    {
+      "id": "257",
+      "version": "20240328",
+      "title": "WWW Lexikon RL",
+      "file_name": "WWW_Lexikon_RL",
+      "isbn": "",
+      "ean": "",
+      "article": "257",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Lexikon_RL.gme"
+    },
+    {
+      "id": "4",
+      "version": "20210414",
+      "title": "WWW Musik",
+      "file_name": "WWW Musik",
+      "isbn": "",
+      "ean": "",
+      "article": "4",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Musik.gme"
     },
     {
+      "id": "69",
+      "version": "20150306",
       "title": "WWW Musik aus aller Welt",
+      "file_name": "WWW Musik aus aller Welt",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "69",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Musik%20aus%20aller%20Welt.gme"
     },
     {
+      "id": "56",
+      "version": "20150105",
       "title": "WWW Pferde und Ponys",
+      "file_name": "WWW Pferde und Ponys",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "56",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Pferde%20und%20Ponys.gme"
     },
     {
+      "id": "18",
+      "version": "20110615",
       "title": "WWW Piraten",
+      "file_name": "WWW Piraten",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "18",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Piraten.gme"
     },
     {
-      "title": "WWW Regenwald",
+      "id": "159",
+      "version": "20201127",
+      "title": "WWW Polizei",
+      "file_name": "WWW_Polizei",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "159",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Polizei.gme"
+    },
+    {
+      "id": "326",
+      "version": "20260707",
+      "title": "WWW Quiz Insekten",
+      "file_name": "WWW_Quiz_Insekten",
+      "isbn": "",
+      "ean": "",
+      "article": "326",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Insekten.gme"
+    },
+    {
+      "id": "325",
+      "version": "20260408",
+      "title": "WWW Quiz Spezialfahrzeuge",
+      "file_name": "WWW_Quiz_Spezialfahrzeuge",
+      "isbn": "",
+      "ean": "",
+      "article": "325",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Spezialfahrzeuge.gme"
+    },
+    {
+      "id": "324",
+      "version": "20260112",
+      "title": "WWW Quiz Sport",
+      "file_name": "WWW_Quiz_Sport",
+      "isbn": "",
+      "ean": "",
+      "article": "324",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Sport.gme"
+    },
+    {
+      "id": "323",
+      "version": "20260112",
+      "title": "WWW Quiz Unsere Voegel",
+      "file_name": "WWW_Quiz_Unsere_Voegel",
+      "isbn": "",
+      "ean": "",
+      "article": "323",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Quiz_Unsere_Voegel.gme"
+    },
+    {
+      "id": "96",
+      "version": "20160419",
+      "title": "WWW Regenwald",
+      "file_name": "WWW Regenwald",
+      "isbn": "",
+      "ean": "",
+      "article": "96",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Regenwald.gme"
     },
     {
+      "id": "31",
+      "version": "20170705",
       "title": "WWW Ritter",
+      "file_name": "WWW Ritter",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "31",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Ritter.gme"
     },
     {
+      "id": "24",
+      "version": "20141117",
       "title": "WWW Stadt",
+      "file_name": "WWW Stadt",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "24",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Stadt.gme"
     },
     {
+      "id": "5",
+      "version": "20111024",
       "title": "WWW Strassenverkehr",
+      "file_name": "WWW Strassenverkehr",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "5",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Strassenverkehr.gme"
     },
     {
+      "id": "25",
+      "version": "20170118",
       "title": "WWW Tiere Afrikas",
+      "file_name": "WWW Tiere Afrikas",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "25",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Tiere%20Afrikas.gme"
     },
     {
-      "title": "WWW Wald",
+      "id": "296",
+      "version": "20250818",
+      "title": "WWW Tiere im Zoo",
+      "file_name": "WWW_Tiere_im_Zoo",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "296",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Tiere_im_Zoo.gme"
+    },
+    {
+      "id": "242",
+      "version": "20230418",
+      "title": "WWW Unser Wald",
+      "file_name": "WWW_Unser_Wald",
+      "isbn": "",
+      "ean": "",
+      "article": "242",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Unser_Wald.gme"
+    },
+    {
+      "id": "19",
+      "version": "20170405",
+      "title": "WWW Wald",
+      "file_name": "WWW Wald",
+      "isbn": "",
+      "ean": "",
+      "article": "19",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Wald.gme"
     },
     {
+      "id": "45",
+      "version": "20191018",
       "title": "WWW Weltatlas",
+      "file_name": "WWW Weltatlas",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "45",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Weltatlas.gme"
     },
     {
-      "title": "WWW Zoo",
+      "id": "274",
+      "version": "20230904",
+      "title": "WWW Wir entdecken die Musik",
+      "file_name": "WWW_Wir_entdecken_die_Musik",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "274",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Wir_entdecken_die_Musik.gme"
+    },
+    {
+      "id": "241",
+      "version": "20220820",
+      "title": "WWW Wir entdecken Pferde und Ponys",
+      "file_name": "WWW_Wir_entdecken_Pferde_und_Ponys",
+      "isbn": "",
+      "ean": "",
+      "article": "241",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Wir_entdecken_Pferde_und_Ponys.gme"
+    },
+    {
+      "id": "293",
+      "version": "20240730",
+      "title": "WWW Wir erkunden den Weltraum",
+      "file_name": "WWW_Wir_erkunden_den_Weltraum",
+      "isbn": "",
+      "ean": "",
+      "article": "293",
+      "url": "https://cdn.ravensburger.de/db/applications/WWW_Wir_erkunden_den_Weltraum.gme"
+    },
+    {
+      "id": "105",
+      "version": "20260327",
+      "title": "WWW Zoo",
+      "file_name": "WWW Zoo",
+      "isbn": "",
+      "ean": "",
+      "article": "105",
       "url": "https://cdn.ravensburger.de/db/applications/WWW%20Zoo.gme"
     },
     {
+      "id": "308",
+      "version": "20250825",
       "title": "Yoga fuer Kinder",
+      "file_name": "Yoga_fuer_Kinder",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "308",
       "url": "https://cdn.ravensburger.de/db/applications/Yoga_fuer_Kinder.gme"
     },
     {
+      "id": "206",
+      "version": "20220516",
       "title": "Zahlen Hexe",
+      "file_name": "Zahlen-Hexe",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "206",
       "url": "https://cdn.ravensburger.de/db/applications/Zahlen-Hexe.gme"
     },
     {
+      "id": "207",
+      "version": "20220616",
       "title": "Zahlen Hexe RL",
+      "file_name": "Zahlen-Hexe_RL",
       "isbn": "",
       "ean": "",
-      "article": "",
+      "article": "207",
       "url": "https://cdn.ravensburger.de/db/applications/Zahlen-Hexe_RL.gme"
-    },
-    {
-      "title": "Zahlen und Mengen",
-      "isbn": "",
-      "ean": "",
-      "article": "",
-      "url": "https://cdn.ravensburger.de/db/applications/LSW_Zahlen_und_Mengen.gme"
     }
   ]
 }
