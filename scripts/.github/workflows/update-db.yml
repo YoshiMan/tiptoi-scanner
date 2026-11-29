@@ -1,0 +1,55 @@
+name: Update tiptoi Database & Deploy Pages
+
+on:
+  schedule:
+    - cron: "0 4 * * 1" # Jeden Montag um 04:00 UTC
+  push:
+    branches: ["main"]
+  workflow_dispatch: # Ermöglicht manuelles Starten per Button
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ravensburger Produktliste aktualisieren
+        run: python scripts/fetch_db.py
+
+      - name: Aktualisierte books.json committen (falls geändert)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/books.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update tiptoi books database"
+            git push
+          fi
+
+      - name: GitHub Pages konfigurieren
+        uses: actions/configure-pages@v5
+
+      - name: Artefakt für GitHub Pages hochladen
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Auf GitHub Pages deployen
+        id: deployment
+        uses: actions/deploy-pages@v4
+        
